@@ -487,7 +487,7 @@ proxies:
   password: cb794c97-bf05-4933-a8dd-d5caeda8396e
   sni: www.apple.com
 - name: 🇭🇰香港-Gemini-IEPL
-  server: bpnpa5ei.jhm.qwer123.net
+  server: f1l3igh3.jhm.qwer123.net
   port: 36602
   type: ss
   cipher: aes-128-gcm
@@ -498,7 +498,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇭🇰香港2-IEPL
-  server: bpnpa5ei.jhm.qwer123.net
+  server: f1l3igh3.jhm.qwer123.net
   port: 36602
   type: ss
   cipher: aes-128-gcm
@@ -509,7 +509,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇹🇼台湾-IEPL
-  server: bpnpa5ei.jhm.qwer123.net
+  server: f1l3igh3.jhm.qwer123.net
   port: 36603
   type: ss
   cipher: aes-128-gcm
@@ -520,7 +520,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇹🇼台湾2-IEPL
-  server: bpnpa5ei.jhm.qwer123.net
+  server: f1l3igh3.jhm.qwer123.net
   port: 36603
   type: ss
   cipher: aes-128-gcm
@@ -531,7 +531,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇸🇬新加坡-Gemini-IEPL
-  server: bpnpa5ei.jhm.qwer123.net
+  server: f1l3igh3.jhm.qwer123.net
   port: 36604
   type: ss
   cipher: aes-128-gcm
@@ -542,7 +542,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇸🇬新加坡2-Gemini-IEPL
-  server: bpnpa5ei.jhm.qwer123.net
+  server: f1l3igh3.jhm.qwer123.net
   port: 36604
   type: ss
   cipher: aes-128-gcm
@@ -553,7 +553,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇯🇵日本-IEPL-GPT
-  server: bpnpa5ei.jhm.qwer123.net
+  server: f1l3igh3.jhm.qwer123.net
   port: 36609
   type: ss
   cipher: aes-128-gcm
@@ -564,7 +564,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇯🇵日本2-IEPL-GPT
-  server: bpnpa5ei.jhm.qwer123.net
+  server: f1l3igh3.jhm.qwer123.net
   port: 36609
   type: ss
   cipher: aes-128-gcm
@@ -575,7 +575,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇯🇵日本家宽-IEPL2
-  server: bpnpa5ei.jhm.qwer123.net
+  server: f1l3igh3.jhm.qwer123.net
   port: 36610
   type: ss
   cipher: aes-128-gcm
@@ -586,7 +586,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇺🇸美国-IEPL-GPT
-  server: bpnpa5ei.jhm.qwer123.net
+  server: f1l3igh3.jhm.qwer123.net
   port: 36608
   type: ss
   cipher: aes-128-gcm
@@ -597,7 +597,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇺🇸美国2-IEPL-GPT
-  server: bpnpa5ei.jhm.qwer123.net
+  server: f1l3igh3.jhm.qwer123.net
   port: 36608
   type: ss
   cipher: aes-128-gcm
@@ -608,7 +608,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇩🇪德国-IEPL
-  server: bpnpa5ei.jhm.qwer123.net
+  server: f1l3igh3.jhm.qwer123.net
   port: 36611
   type: ss
   cipher: aes-128-gcm
