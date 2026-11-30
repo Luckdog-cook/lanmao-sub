@@ -763,8 +763,29 @@
       }
     },
     {
+      "tag": "🇨🇳台湾高速02|BGP|流媒体",
+      "server": "aws-link62.lxyun.xyz",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "cb794c97-bf05-4933-a8dd-d5caeda8396e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "download-porter.hoyoverse.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "BbGC1BZ5U8aNMklg5wKBTwgPdLSWZjBYb1KL3HWsCA0",
+          "short_id": "e5e319f4"
+        }
+      }
+    },
+    {
       "tag": "🇭🇰香港-Gemini-IEPL",
-      "server": "f1l3igh3.jhm.qwer123.net",
+      "server": "k48yi8.pty.asdfgh123.net",
       "server_port": 36602,
       "type": "shadowsocks",
       "method": "aes-128-gcm",
@@ -784,7 +805,7 @@
     },
     {
       "tag": "🇹🇼台湾-IEPL",
-      "server": "f1l3igh3.jhm.qwer123.net",
+      "server": "k48yi8.pty.asdfgh123.net",
       "server_port": 36603,
       "type": "shadowsocks",
       "method": "aes-128-gcm",
@@ -804,7 +825,7 @@
     },
     {
       "tag": "🇸🇬新加坡-Gemini-IEPL",
-      "server": "f1l3igh3.jhm.qwer123.net",
+      "server": "k48yi8.pty.asdfgh123.net",
       "server_port": 36604,
       "type": "shadowsocks",
       "method": "aes-128-gcm",
@@ -824,7 +845,7 @@
     },
     {
       "tag": "🇯🇵日本-IEPL-GPT",
-      "server": "f1l3igh3.jhm.qwer123.net",
+      "server": "k48yi8.pty.asdfgh123.net",
       "server_port": 36609,
       "type": "shadowsocks",
       "method": "aes-128-gcm",
@@ -854,7 +875,7 @@
     },
     {
       "tag": "🇺🇸美国-IEPL-GPT",
-      "server": "f1l3igh3.jhm.qwer123.net",
+      "server": "k48yi8.pty.asdfgh123.net",
       "server_port": 36608,
       "type": "shadowsocks",
       "method": "aes-128-gcm",
@@ -874,7 +895,7 @@
     },
     {
       "tag": "🇩🇪德国-IEPL",
-      "server": "f1l3igh3.jhm.qwer123.net",
+      "server": "k48yi8.pty.asdfgh123.net",
       "server_port": 36611,
       "type": "shadowsocks",
       "method": "aes-128-gcm",

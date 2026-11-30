@@ -486,8 +486,22 @@ proxies:
   type: hysteria2
   password: cb794c97-bf05-4933-a8dd-d5caeda8396e
   sni: www.apple.com
+- name: 🇨🇳台湾高速02|BGP|流媒体
+  server: aws-link62.lxyun.xyz
+  port: 443
+  type: vless
+  uuid: cb794c97-bf05-4933-a8dd-d5caeda8396e
+  network: tcp
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: download-porter.hoyoverse.com
+  client-fingerprint: safari
+  reality-opts:
+    public-key: BbGC1BZ5U8aNMklg5wKBTwgPdLSWZjBYb1KL3HWsCA0
+    short-id: e5e319f4
 - name: 🇭🇰香港-Gemini-IEPL
-  server: f1l3igh3.jhm.qwer123.net
+  server: k48yi8.pty.asdfgh123.net
   port: 36602
   type: ss
   cipher: aes-128-gcm
@@ -509,7 +523,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇹🇼台湾-IEPL
-  server: f1l3igh3.jhm.qwer123.net
+  server: k48yi8.pty.asdfgh123.net
   port: 36603
   type: ss
   cipher: aes-128-gcm
@@ -531,7 +545,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇸🇬新加坡-Gemini-IEPL
-  server: f1l3igh3.jhm.qwer123.net
+  server: k48yi8.pty.asdfgh123.net
   port: 36604
   type: ss
   cipher: aes-128-gcm
@@ -553,7 +567,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇯🇵日本-IEPL-GPT
-  server: f1l3igh3.jhm.qwer123.net
+  server: k48yi8.pty.asdfgh123.net
   port: 36609
   type: ss
   cipher: aes-128-gcm
@@ -586,7 +600,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇺🇸美国-IEPL-GPT
-  server: f1l3igh3.jhm.qwer123.net
+  server: k48yi8.pty.asdfgh123.net
   port: 36608
   type: ss
   cipher: aes-128-gcm
@@ -608,7 +622,7 @@ proxies:
     mode: http
     host: 672f802b15cc3428ebc095121f38e39f.baidu.com
 - name: 🇩🇪德国-IEPL
-  server: f1l3igh3.jhm.qwer123.net
+  server: k48yi8.pty.asdfgh123.net
   port: 36611
   type: ss
   cipher: aes-128-gcm
@@ -666,6 +680,7 @@ proxy-groups:
   - 🇺🇸美国03|流媒体|0.1x
   - 🇺🇸美国04|流媒体|0.1x
   - 🇺🇸美国05|流媒体|0.1x
+  - 🇨🇳台湾高速02|BGP|流媒体
   - 🇭🇰香港-Gemini-IEPL
   - 🇭🇰香港2-IEPL
   - 🇹🇼台湾-IEPL
@@ -725,6 +740,7 @@ proxy-groups:
   - 🇺🇸美国03|流媒体|0.1x
   - 🇺🇸美国04|流媒体|0.1x
   - 🇺🇸美国05|流媒体|0.1x
+  - 🇨🇳台湾高速02|BGP|流媒体
   - 🇭🇰香港-Gemini-IEPL
   - 🇭🇰香港2-IEPL
   - 🇹🇼台湾-IEPL
