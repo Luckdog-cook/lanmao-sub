@@ -1,3 +1,2 @@
-vless://92bf29cc-ee08-4c97-bf0b-b4dff41e5bd8@d03.jinggai.online:24443?encryption=none&type=tcp&security=reality&sni=www.comdomlaxone.store&fp=chrome&pbk=ajwPK9RiMeDGIJy2gLlfucMv-uRuk12QoiLSCz4it2I&sid=0c0ccdcdf03ad6d2&flow=xtls-rprx-vision#%F0%9F%87%BA%F0%9F%87%B8%20US03-a1
-vless://92bf29cc-ee08-4c97-bf0b-b4dff41e5bd8@h02b.jinggai.online:443?encryption=none&type=ws&security=tls&sni=h02b.jinggai.online&fp=chrome&path=%2Fh02%2Fentry&host=h02b.jinggai.online#%F0%9F%87%AD%F0%9F%87%B0%20HK02-b
-vless://92bf29cc-ee08-4c97-bf0b-b4dff41e5bd8@t01b.jinggai.online:443?encryption=none&type=ws&security=tls&sni=t01b.jinggai.online&fp=chrome&path=%2Ft01%2Fentry&host=t01b.jinggai.online#%F0%9F%87%B9%F0%9F%87%BC%20TW01-b
+vless://af006a39-dd49-417d-a974-54e5e0128b9e@h02b.jinggai.online:443?encryption=none&type=ws&security=tls&sni=h02b.jinggai.online&fp=chrome&path=%2Fh02%2Fentry&host=h02b.jinggai.online#%F0%9F%87%AD%F0%9F%87%B0%20HK02-b
+vless://af006a39-dd49-417d-a974-54e5e0128b9e@h02.jinggai.online:443?encryption=none&type=ws&security=tls&sni=h02.jinggai.online&fp=chrome&path=%2Fh02%2Fdirect&host=h02.jinggai.online#%F0%9F%87%AD%F0%9F%87%B0%20HK02-a2

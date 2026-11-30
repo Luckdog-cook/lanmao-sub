@@ -14,7 +14,6 @@ dns:
   - +.lan
   - +.local
   - geosite:private
-  - geosite:cn
   default-nameserver:
   - 223.5.5.5
   - 119.29.29.29
@@ -32,29 +31,11 @@ dns:
     - https://1.1.1.1/dns-query
     - https://dns.google/dns-query
 proxies:
-- name: 🇺🇸 US03-a1
-  type: vless
-  server: d03.jinggai.online
-  port: 24443
-  uuid: 92bf29cc-ee08-4c97-bf0b-b4dff41e5bd8
-  alterId: 0
-  cipher: auto
-  udp: true
-  flow: xtls-rprx-vision
-  encryption: none
-  tls: true
-  skip-cert-verify: false
-  servername: www.comdomlaxone.store
-  reality-opts:
-    public-key: ajwPK9RiMeDGIJy2gLlfucMv-uRuk12QoiLSCz4it2I
-    short-id: 0c0ccdcdf03ad6d2
-  client-fingerprint: chrome
-  network: tcp
 - name: 🇭🇰 HK02-b
   type: vless
   server: h02b.jinggai.online
   port: 443
-  uuid: 92bf29cc-ee08-4c97-bf0b-b4dff41e5bd8
+  uuid: af006a39-dd49-417d-a974-54e5e0128b9e
   alterId: 0
   cipher: auto
   udp: true
@@ -69,11 +50,11 @@ proxies:
     path: /h02/entry
     headers:
       Host: h02b.jinggai.online
-- name: 🇹🇼 TW01-b
+- name: 🇭🇰 HK02-a2
   type: vless
-  server: t01b.jinggai.online
+  server: h02.jinggai.online
   port: 443
-  uuid: 92bf29cc-ee08-4c97-bf0b-b4dff41e5bd8
+  uuid: af006a39-dd49-417d-a974-54e5e0128b9e
   alterId: 0
   cipher: auto
   udp: true
@@ -81,142 +62,126 @@ proxies:
   encryption: none
   tls: true
   skip-cert-verify: false
-  servername: t01b.jinggai.online
+  servername: h02.jinggai.online
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /t01/entry
+    path: /h02/direct
     headers:
-      Host: t01b.jinggai.online
+      Host: h02.jinggai.online
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
   - 🔯 故障转移
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: 🔯 故障转移
   type: fallback
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: 📲 Telegram
   type: select
   proxies:
   - 🚀 节点选择
   - ♻️ 自动选择
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: 🤖 AI 服务
   type: select
   proxies:
   - 🚀 节点选择
   - ♻️ 自动选择
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: 🎬 国际媒体
   type: select
   proxies:
   - 🚀 节点选择
   - ♻️ 自动选择
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: 📺 巴哈姆特
   type: select
   proxies:
   - 🚀 节点选择
   - ♻️ 自动选择
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: 🎵 音乐流媒体
   type: select
   proxies:
   - 🚀 节点选择
   - ♻️ 自动选择
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: 🌏 谷歌服务
   type: select
   proxies:
   - DIRECT
   - 🚀 节点选择
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: 🍎 苹果服务
   type: select
   proxies:
   - DIRECT
   - 🚀 节点选择
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - DIRECT
   - 🚀 节点选择
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: 🎮 游戏平台
   type: select
   proxies:
   - 🚀 节点选择
   - ♻️ 自动选择
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: 📢 社交媒体
   type: select
   proxies:
   - 🚀 节点选择
   - ♻️ 自动选择
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: 🐟 兜底分流
   type: select
   proxies:
   - 🚀 节点选择
   - ♻️ 自动选择
   - DIRECT
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: 🎯 全球直连
   type: select
   proxies:
   - DIRECT
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 - name: 🛑 广告拦截
   type: select
   proxies:
   - REJECT
-  - 🇺🇸 US03-a1
   - 🇭🇰 HK02-b
-  - 🇹🇼 TW01-b
+  - 🇭🇰 HK02-a2
 rules:
 - GEOSITE,category-ads-all,🛑 广告拦截
 - DOMAIN-SUFFIX,doubleclick.net,🛑 广告拦截
