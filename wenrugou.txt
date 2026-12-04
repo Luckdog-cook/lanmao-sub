@@ -4,6 +4,346 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
+- name: '|CMCU|-HK-01'
+  server: cmcu.qixi.lol
+  port: 28838
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: hk01.node.qixi.best
+- name: '|CMCU|-HK-02'
+  server: cmcu.qixi.lol
+  port: 22857
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: hk02.node.qixi.best
+- name: '|CMCU|-HK-03'
+  server: cmcu.qixi.lol
+  port: 22868
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: hk03.node.qixi.best
+- name: '|CMCU|-HK-05'
+  server: cmcu.qixi.lol
+  port: 22578
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: hk05.node.qixi.best
+- name: '|CMCU|-HK-06'
+  server: cmcu.qixi.lol
+  port: 22787
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: hk06.node.qixi.best
+- name: '|CMCU|-HK-07'
+  server: cmcu.qixi.lol
+  port: 22688
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: hk07.node.qixi.best
+- name: CT-HK-01
+  server: hk01.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: hk01.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: hk01.node.qixi.best
+- name: CT-HK-02
+  server: hk02.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: hk02.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: hk02.node.qixi.best
+- name: CT-HK-03
+  server: hk03.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: hk03.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: hk03.node.qixi.best
+- name: CT-HK-05
+  server: hk05.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: hk05.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: hk05.node.qixi.best
+- name: CT-HK-06
+  server: hk06.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: hk06.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: hk06.node.qixi.best
+- name: CT-HK-07
+  server: hk07.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: hk07.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: hk07.node.qixi.best
+- name: '|CMCU|-JP-01'
+  server: 45.192.197.241
+  port: 16606
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: jp01.node.qixi.best
+- name: '|CMCU|-JP-02'
+  server: cmcu.qixi.lol
+  port: 23808
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: jp02.node.qixi.best
+- name: '|CMCU|-JP-03'
+  server: 45.192.197.243
+  port: 16606
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: jp03.node.qixi.best
+- name: '|CMCU|-JP-04'
+  server: 45.192.197.24
+  port: 16606
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: jp04.node.qixi.best
+- name: '|CMCU|-JP-05'
+  server: cmcu.qixi.lol
+  port: 23120
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: jp05.node.qixi.best
+- name: '|CMCU|-JP-06'
+  server: 216.23.120.16
+  port: 16606
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: jp06.node.qixi.best
+- name: '|CMCU|-JP-07'
+  server: 217.217.78.55
+  port: 16606
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: jp07.node.qixi.best
+- name: CT-JP-01
+  server: JP01.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: jp01.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: jp01.node.qixi.best
+- name: CT-JP-02
+  server: JP02.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: jp02.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: jp02.node.qixi.best
+- name: CT-JP-03
+  server: JP03.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: jp03.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: jp03.node.qixi.best
+- name: CT-JP-04
+  server: JP04.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: jp04.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: jp04.node.qixi.best
+- name: CT-JP-05
+  server: jp05.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: jp05.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: jp05.node.qixi.best
+- name: CT-JP-06
+  server: jp06.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: jp06.node.qixi.best
+  client-fingerprint: edge
+  ws-opts:
+    path: /dwn
+    headers:
+      Host: jp06.node.qixi.best
+- name: CT-JP-07
+  server: jp07.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: jp07.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: jp07.node.qixi.best
+- name: '|CMCU|-TW-01'
+  server: cmcu.qixi.lol
+  port: 26882
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: tw01.node.qixi.best
+- name: CT-TW-01
+  server: tw01.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: tw01.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: tw01.node.qixi.best
+- name: '|CMCU|-US-01'
+  server: cmcu.qixi.lol
+  port: 26883
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: us01.node.qixi.best
+- name: CT-US-01
+  server: us01.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: us01.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: us01.node.qixi.best
+- name: '|CMCU|-US-02'
+  server: cmcu.qixi.lol
+  port: 26885
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: us02.node.qixi.best
+- name: CT-US-02
+  server: us02.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: us02.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: us02.node.qixi.best
+- name: '|CU|-DE-01'
+  server: 193.168.200.241
+  port: 16606
+  type: hysteria2
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  sni: de01.node.qixi.best
+- name: '|CTCU|-DE-01'
+  server: de01.node.qixi.best
+  port: 443
+  type: trojan
+  password: 2a75f0b3-b82a-424d-888b-4ef2eb08654c
+  network: ws
+  udp: true
+  tls: true
+  servername: de01.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: de01.node.qixi.best
 - name: 🇭🇰香港-Gemini-IEPL
   server: k48yi8.pty.asdfgh123.net
   port: 36602
@@ -141,6 +481,40 @@ proxy-groups:
   type: select
   proxies:
   - 自动优选
+  - '|CMCU|-HK-01'
+  - '|CMCU|-HK-02'
+  - '|CMCU|-HK-03'
+  - '|CMCU|-HK-05'
+  - '|CMCU|-HK-06'
+  - '|CMCU|-HK-07'
+  - CT-HK-01
+  - CT-HK-02
+  - CT-HK-03
+  - CT-HK-05
+  - CT-HK-06
+  - CT-HK-07
+  - '|CMCU|-JP-01'
+  - '|CMCU|-JP-02'
+  - '|CMCU|-JP-03'
+  - '|CMCU|-JP-04'
+  - '|CMCU|-JP-05'
+  - '|CMCU|-JP-06'
+  - '|CMCU|-JP-07'
+  - CT-JP-01
+  - CT-JP-02
+  - CT-JP-03
+  - CT-JP-04
+  - CT-JP-05
+  - CT-JP-06
+  - CT-JP-07
+  - '|CMCU|-TW-01'
+  - CT-TW-01
+  - '|CMCU|-US-01'
+  - CT-US-01
+  - '|CMCU|-US-02'
+  - CT-US-02
+  - '|CU|-DE-01'
+  - '|CTCU|-DE-01'
   - 🇭🇰香港-Gemini-IEPL
   - 🇭🇰香港2-IEPL
   - 🇹🇼台湾-IEPL
@@ -157,6 +531,40 @@ proxy-groups:
 - name: 自动优选
   type: url-test
   proxies:
+  - '|CMCU|-HK-01'
+  - '|CMCU|-HK-02'
+  - '|CMCU|-HK-03'
+  - '|CMCU|-HK-05'
+  - '|CMCU|-HK-06'
+  - '|CMCU|-HK-07'
+  - CT-HK-01
+  - CT-HK-02
+  - CT-HK-03
+  - CT-HK-05
+  - CT-HK-06
+  - CT-HK-07
+  - '|CMCU|-JP-01'
+  - '|CMCU|-JP-02'
+  - '|CMCU|-JP-03'
+  - '|CMCU|-JP-04'
+  - '|CMCU|-JP-05'
+  - '|CMCU|-JP-06'
+  - '|CMCU|-JP-07'
+  - CT-JP-01
+  - CT-JP-02
+  - CT-JP-03
+  - CT-JP-04
+  - CT-JP-05
+  - CT-JP-06
+  - CT-JP-07
+  - '|CMCU|-TW-01'
+  - CT-TW-01
+  - '|CMCU|-US-01'
+  - CT-US-01
+  - '|CMCU|-US-02'
+  - CT-US-02
+  - '|CU|-DE-01'
+  - '|CTCU|-DE-01'
   - 🇭🇰香港-Gemini-IEPL
   - 🇭🇰香港2-IEPL
   - 🇹🇼台湾-IEPL
