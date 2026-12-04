@@ -1,2 +1,2 @@
-vless://af006a39-dd49-417d-a974-54e5e0128b9e@h02b.jinggai.online:443?encryption=none&type=ws&security=tls&sni=h02b.jinggai.online&fp=chrome&path=%2Fh02%2Fentry&host=h02b.jinggai.online#%F0%9F%87%AD%F0%9F%87%B0%20HK02-b
-vless://af006a39-dd49-417d-a974-54e5e0128b9e@h02.jinggai.online:443?encryption=none&type=ws&security=tls&sni=h02.jinggai.online&fp=chrome&path=%2Fh02%2Fdirect&host=h02.jinggai.online#%F0%9F%87%AD%F0%9F%87%B0%20HK02-a2
+vless://bc7c683e-f78d-4f71-9809-1b6685882d86@h02b.jinggai.online:443?encryption=none&type=ws&security=tls&sni=h02b.jinggai.online&fp=chrome&path=%2Fh02%2Fentry&host=h02b.jinggai.online#%F0%9F%87%AD%F0%9F%87%B0%20HK02-b
+vless://bc7c683e-f78d-4f71-9809-1b6685882d86@h02.jinggai.online:443?encryption=none&type=ws&security=tls&sni=h02.jinggai.online&fp=chrome&path=%2Fh02%2Fdirect&host=h02.jinggai.online#%F0%9F%87%AD%F0%9F%87%B0%20HK02-a2

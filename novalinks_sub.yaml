@@ -35,7 +35,7 @@ proxies:
   type: vless
   server: h02b.jinggai.online
   port: 443
-  uuid: af006a39-dd49-417d-a974-54e5e0128b9e
+  uuid: bc7c683e-f78d-4f71-9809-1b6685882d86
   alterId: 0
   cipher: auto
   udp: true
@@ -54,7 +54,7 @@ proxies:
   type: vless
   server: h02.jinggai.online
   port: 443
-  uuid: af006a39-dd49-417d-a974-54e5e0128b9e
+  uuid: bc7c683e-f78d-4f71-9809-1b6685882d86
   alterId: 0
   cipher: auto
   udp: true

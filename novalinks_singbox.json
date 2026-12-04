@@ -5,7 +5,7 @@
    "tag": "🇭🇰 HK02-b",
    "server": "h02b.jinggai.online",
    "server_port": 443,
-   "uuid": "af006a39-dd49-417d-a974-54e5e0128b9e",
+   "uuid": "bc7c683e-f78d-4f71-9809-1b6685882d86",
    "tls": {
     "enabled": true,
     "server_name": "h02b.jinggai.online",
@@ -27,7 +27,7 @@
    "tag": "🇭🇰 HK02-a2",
    "server": "h02.jinggai.online",
    "server_port": 443,
-   "uuid": "af006a39-dd49-417d-a974-54e5e0128b9e",
+   "uuid": "bc7c683e-f78d-4f71-9809-1b6685882d86",
    "tls": {
     "enabled": true,
     "server_name": "h02.jinggai.online",
