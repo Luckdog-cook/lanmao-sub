@@ -528,6 +528,50 @@
     },
     {
       "type": "vless",
+      "tag": "[CN]英国-vip-348",
+      "server": "zzfxgcp.mateflora.com",
+      "server_port": 43421,
+      "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
+      "tls": {
+        "enabled": true,
+        "server_name": "psstatic.cdn.bcebos.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "jZqildCuu5U4XUDXu1q7l-wn3qnQMsP50Yh4X6TcKyo",
+          "short_id": "37543fac86"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "type": "vless",
+      "tag": "[CN]英国-vip-449",
+      "server": "zfxsxg.zalolink.com",
+      "server_port": 43866,
+      "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
+      "tls": {
+        "enabled": true,
+        "server_name": "psstatic.cdn.bcebos.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "jZqildCuu5U4XUDXu1q7l-wn3qnQMsP50Yh4X6TcKyo",
+          "short_id": "37543fac86"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "type": "vless",
       "tag": "[Global]澳大利亚-vip-113",
       "server": "zfxsxg.zalolink.com",
       "server_port": 36071,
@@ -1021,6 +1065,50 @@
       "flow": "xtls-rprx-vision"
     },
     {
+      "type": "vless",
+      "tag": "[Global]英国-vip-348",
+      "server": "zzfxgcp.mateflora.com",
+      "server_port": 43421,
+      "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
+      "tls": {
+        "enabled": true,
+        "server_name": "psstatic.cdn.bcebos.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "jZqildCuu5U4XUDXu1q7l-wn3qnQMsP50Yh4X6TcKyo",
+          "short_id": "37543fac86"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "type": "vless",
+      "tag": "[Global]英国-vip-449",
+      "server": "zfxsxg.zalolink.com",
+      "server_port": 43866,
+      "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
+      "tls": {
+        "enabled": true,
+        "server_name": "psstatic.cdn.bcebos.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "jZqildCuu5U4XUDXu1q7l-wn3qnQMsP50Yh4X6TcKyo",
+          "short_id": "37543fac86"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
       "type": "direct",
       "tag": "direct"
     },
@@ -1059,6 +1147,8 @@
         "[CN]德国-vip-442",
         "[CN]英国-vip-246",
         "[CN]香港-vip-447",
+        "[CN]英国-vip-348",
+        "[CN]英国-vip-449",
         "[Global]澳大利亚-vip-113",
         "[Global]德国-vip-115",
         "[Global]澳大利亚-vip-216",
@@ -1086,6 +1176,8 @@
         "[Global]德国-vip-442",
         "[Global]英国-vip-246",
         "[Global]香港-vip-447",
+        "[Global]英国-vip-348",
+        "[Global]英国-vip-449",
         "direct"
       ],
       "default": "[CN]澳大利亚-vip-113"
@@ -1121,6 +1213,8 @@
         "[CN]德国-vip-442",
         "[CN]英国-vip-246",
         "[CN]香港-vip-447",
+        "[CN]英国-vip-348",
+        "[CN]英国-vip-449",
         "[Global]澳大利亚-vip-113",
         "[Global]德国-vip-115",
         "[Global]澳大利亚-vip-216",
@@ -1147,7 +1241,9 @@
         "[Global]德国-vip-341",
         "[Global]德国-vip-442",
         "[Global]英国-vip-246",
-        "[Global]香港-vip-447"
+        "[Global]香港-vip-447",
+        "[Global]英国-vip-348",
+        "[Global]英国-vip-449"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "5m"
