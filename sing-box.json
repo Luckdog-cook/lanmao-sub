@@ -327,30 +327,8 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "type": "vless",
-      "tag": "[CN]新加坡-vip-535",
-      "server": "zfxsxg2.zalolink.com",
-      "server_port": 29969,
-      "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.lamer.com.sg",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "insecure": false,
-        "reality": {
-          "enabled": true,
-          "public_key": "HbAbCQFEIlLFQVy4HO9boFlH6CLSreXe4rmdxKltuBI",
-          "short_id": "8a01d620b9f322"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "type": "hysteria2",
-      "tag": "[CN]香港-vip-236",
+      "tag": "[CN]香港-vip-235",
       "server": "dgxzxf2.mateflora.com",
       "server_port": 443,
       "password": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -362,7 +340,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "[CN]美国-vip-537",
+      "tag": "[CN]美国-vip-536",
       "server": "nb1uxs1.mateflora.com",
       "server_port": 443,
       "password": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -374,9 +352,9 @@
     },
     {
       "type": "vless",
-      "tag": "[CN]新加坡-vip-638",
-      "server": "zfxsxg2.zalolink.com",
-      "server_port": 36370,
+      "tag": "[CN]新加坡-vip-537",
+      "server": "zfxsxg.zalolink.com",
+      "server_port": 52331,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
       "tls": {
         "enabled": true,
@@ -396,7 +374,7 @@
     },
     {
       "type": "vless",
-      "tag": "[CN]越南-vip-139",
+      "tag": "[CN]越南-vip-138",
       "server": "zzfxgcp.mateflora.com",
       "server_port": 30735,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -418,9 +396,9 @@
     },
     {
       "type": "vless",
-      "tag": "[CN]越南-vip-240",
-      "server": "zfxsxg2.zalolink.com",
-      "server_port": 45512,
+      "tag": "[CN]越南-vip-239",
+      "server": "zfxsxg.zalolink.com",
+      "server_port": 51289,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
       "tls": {
         "enabled": true,
@@ -440,7 +418,7 @@
     },
     {
       "type": "vless",
-      "tag": "[CN]德国-vip-341",
+      "tag": "[CN]德国-vip-340",
       "server": "nb1dxes.mate-fox.com",
       "server_port": 443,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -462,7 +440,7 @@
     },
     {
       "type": "vless",
-      "tag": "[CN]德国-vip-442",
+      "tag": "[CN]德国-vip-441",
       "server": "zzfxgcp.mateflora.com",
       "server_port": 32846,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -484,7 +462,7 @@
     },
     {
       "type": "vless",
-      "tag": "[CN]英国-vip-246",
+      "tag": "[CN]英国-vip-245",
       "server": "zzfxgcp.mateflora.com",
       "server_port": 35620,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -506,7 +484,7 @@
     },
     {
       "type": "vless",
-      "tag": "[CN]香港-vip-447",
+      "tag": "[CN]香港-vip-446",
       "server": "zzfxgcp.mateflora.com",
       "server_port": 33801,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -528,7 +506,7 @@
     },
     {
       "type": "vless",
-      "tag": "[CN]英国-vip-348",
+      "tag": "[CN]英国-vip-347",
       "server": "zzfxgcp.mateflora.com",
       "server_port": 43421,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -550,7 +528,7 @@
     },
     {
       "type": "vless",
-      "tag": "[CN]英国-vip-449",
+      "tag": "[CN]英国-vip-448",
       "server": "zfxsxg.zalolink.com",
       "server_port": 43866,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -566,6 +544,28 @@
           "enabled": true,
           "public_key": "jZqildCuu5U4XUDXu1q7l-wn3qnQMsP50Yh4X6TcKyo",
           "short_id": "37543fac86"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "type": "vless",
+      "tag": "[CN]德国-vip-549",
+      "server": "rbzf.supertoolify.com",
+      "server_port": 33810,
+      "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
+      "tls": {
+        "enabled": true,
+        "server_name": "psstatic.cdn.bcebos.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "7AQ9KT4Os4AsLjzhw4HAa-V0xRWbknYpbAW2ukqt4EQ",
+          "short_id": "6fb41c9dc1"
         }
       },
       "flow": "xtls-rprx-vision"
@@ -865,30 +865,8 @@
       "flow": "xtls-rprx-vision"
     },
     {
-      "type": "vless",
-      "tag": "[Global]新加坡-vip-535",
-      "server": "zfxsxg2.zalolink.com",
-      "server_port": 29969,
-      "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.lamer.com.sg",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "insecure": false,
-        "reality": {
-          "enabled": true,
-          "public_key": "HbAbCQFEIlLFQVy4HO9boFlH6CLSreXe4rmdxKltuBI",
-          "short_id": "8a01d620b9f322"
-        }
-      },
-      "flow": "xtls-rprx-vision"
-    },
-    {
       "type": "hysteria2",
-      "tag": "[Global]香港-vip-236",
+      "tag": "[Global]香港-vip-235",
       "server": "dgxzxf2.mateflora.com",
       "server_port": 443,
       "password": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -900,7 +878,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "[Global]美国-vip-537",
+      "tag": "[Global]美国-vip-536",
       "server": "nb1uxs1.mateflora.com",
       "server_port": 443,
       "password": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -912,9 +890,9 @@
     },
     {
       "type": "vless",
-      "tag": "[Global]新加坡-vip-638",
-      "server": "zfxsxg2.zalolink.com",
-      "server_port": 36370,
+      "tag": "[Global]新加坡-vip-537",
+      "server": "zfxsxg.zalolink.com",
+      "server_port": 52331,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
       "tls": {
         "enabled": true,
@@ -934,7 +912,7 @@
     },
     {
       "type": "vless",
-      "tag": "[Global]越南-vip-139",
+      "tag": "[Global]越南-vip-138",
       "server": "zzfxgcp.mateflora.com",
       "server_port": 30735,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -956,9 +934,9 @@
     },
     {
       "type": "vless",
-      "tag": "[Global]越南-vip-240",
-      "server": "zfxsxg2.zalolink.com",
-      "server_port": 45512,
+      "tag": "[Global]越南-vip-239",
+      "server": "zfxsxg.zalolink.com",
+      "server_port": 51289,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
       "tls": {
         "enabled": true,
@@ -978,7 +956,7 @@
     },
     {
       "type": "vless",
-      "tag": "[Global]德国-vip-341",
+      "tag": "[Global]德国-vip-340",
       "server": "nb1dxes.mate-fox.com",
       "server_port": 443,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -1000,7 +978,7 @@
     },
     {
       "type": "vless",
-      "tag": "[Global]德国-vip-442",
+      "tag": "[Global]德国-vip-441",
       "server": "zzfxgcp.mateflora.com",
       "server_port": 32846,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -1022,7 +1000,7 @@
     },
     {
       "type": "vless",
-      "tag": "[Global]英国-vip-246",
+      "tag": "[Global]英国-vip-245",
       "server": "zzfxgcp.mateflora.com",
       "server_port": 35620,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -1044,7 +1022,7 @@
     },
     {
       "type": "vless",
-      "tag": "[Global]香港-vip-447",
+      "tag": "[Global]香港-vip-446",
       "server": "zzfxgcp.mateflora.com",
       "server_port": 33801,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -1066,7 +1044,7 @@
     },
     {
       "type": "vless",
-      "tag": "[Global]英国-vip-348",
+      "tag": "[Global]英国-vip-347",
       "server": "zzfxgcp.mateflora.com",
       "server_port": 43421,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -1088,7 +1066,7 @@
     },
     {
       "type": "vless",
-      "tag": "[Global]英国-vip-449",
+      "tag": "[Global]英国-vip-448",
       "server": "zfxsxg.zalolink.com",
       "server_port": 43866,
       "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
@@ -1104,6 +1082,28 @@
           "enabled": true,
           "public_key": "jZqildCuu5U4XUDXu1q7l-wn3qnQMsP50Yh4X6TcKyo",
           "short_id": "37543fac86"
+        }
+      },
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "type": "vless",
+      "tag": "[Global]德国-vip-549",
+      "server": "rbzf.supertoolify.com",
+      "server_port": 33810,
+      "uuid": "69b6b450-7905-471b-908a-00e38ed0ee4a",
+      "tls": {
+        "enabled": true,
+        "server_name": "psstatic.cdn.bcebos.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "7AQ9KT4Os4AsLjzhw4HAa-V0xRWbknYpbAW2ukqt4EQ",
+          "short_id": "6fb41c9dc1"
         }
       },
       "flow": "xtls-rprx-vision"
@@ -1137,18 +1137,18 @@
         "[CN]新加坡-vip-430",
         "[CN]韩国-vip-131",
         "[CN]韩国-vip-232",
-        "[CN]新加坡-vip-535",
-        "[CN]香港-vip-236",
-        "[CN]美国-vip-537",
-        "[CN]新加坡-vip-638",
-        "[CN]越南-vip-139",
-        "[CN]越南-vip-240",
-        "[CN]德国-vip-341",
-        "[CN]德国-vip-442",
-        "[CN]英国-vip-246",
-        "[CN]香港-vip-447",
-        "[CN]英国-vip-348",
-        "[CN]英国-vip-449",
+        "[CN]香港-vip-235",
+        "[CN]美国-vip-536",
+        "[CN]新加坡-vip-537",
+        "[CN]越南-vip-138",
+        "[CN]越南-vip-239",
+        "[CN]德国-vip-340",
+        "[CN]德国-vip-441",
+        "[CN]英国-vip-245",
+        "[CN]香港-vip-446",
+        "[CN]英国-vip-347",
+        "[CN]英国-vip-448",
+        "[CN]德国-vip-549",
         "[Global]澳大利亚-vip-113",
         "[Global]德国-vip-115",
         "[Global]澳大利亚-vip-216",
@@ -1166,18 +1166,18 @@
         "[Global]新加坡-vip-430",
         "[Global]韩国-vip-131",
         "[Global]韩国-vip-232",
-        "[Global]新加坡-vip-535",
-        "[Global]香港-vip-236",
-        "[Global]美国-vip-537",
-        "[Global]新加坡-vip-638",
-        "[Global]越南-vip-139",
-        "[Global]越南-vip-240",
-        "[Global]德国-vip-341",
-        "[Global]德国-vip-442",
-        "[Global]英国-vip-246",
-        "[Global]香港-vip-447",
-        "[Global]英国-vip-348",
-        "[Global]英国-vip-449",
+        "[Global]香港-vip-235",
+        "[Global]美国-vip-536",
+        "[Global]新加坡-vip-537",
+        "[Global]越南-vip-138",
+        "[Global]越南-vip-239",
+        "[Global]德国-vip-340",
+        "[Global]德国-vip-441",
+        "[Global]英国-vip-245",
+        "[Global]香港-vip-446",
+        "[Global]英国-vip-347",
+        "[Global]英国-vip-448",
+        "[Global]德国-vip-549",
         "direct"
       ],
       "default": "[CN]澳大利亚-vip-113"
@@ -1203,18 +1203,18 @@
         "[CN]新加坡-vip-430",
         "[CN]韩国-vip-131",
         "[CN]韩国-vip-232",
-        "[CN]新加坡-vip-535",
-        "[CN]香港-vip-236",
-        "[CN]美国-vip-537",
-        "[CN]新加坡-vip-638",
-        "[CN]越南-vip-139",
-        "[CN]越南-vip-240",
-        "[CN]德国-vip-341",
-        "[CN]德国-vip-442",
-        "[CN]英国-vip-246",
-        "[CN]香港-vip-447",
-        "[CN]英国-vip-348",
-        "[CN]英国-vip-449",
+        "[CN]香港-vip-235",
+        "[CN]美国-vip-536",
+        "[CN]新加坡-vip-537",
+        "[CN]越南-vip-138",
+        "[CN]越南-vip-239",
+        "[CN]德国-vip-340",
+        "[CN]德国-vip-441",
+        "[CN]英国-vip-245",
+        "[CN]香港-vip-446",
+        "[CN]英国-vip-347",
+        "[CN]英国-vip-448",
+        "[CN]德国-vip-549",
         "[Global]澳大利亚-vip-113",
         "[Global]德国-vip-115",
         "[Global]澳大利亚-vip-216",
@@ -1232,18 +1232,18 @@
         "[Global]新加坡-vip-430",
         "[Global]韩国-vip-131",
         "[Global]韩国-vip-232",
-        "[Global]新加坡-vip-535",
-        "[Global]香港-vip-236",
-        "[Global]美国-vip-537",
-        "[Global]新加坡-vip-638",
-        "[Global]越南-vip-139",
-        "[Global]越南-vip-240",
-        "[Global]德国-vip-341",
-        "[Global]德国-vip-442",
-        "[Global]英国-vip-246",
-        "[Global]香港-vip-447",
-        "[Global]英国-vip-348",
-        "[Global]英国-vip-449"
+        "[Global]香港-vip-235",
+        "[Global]美国-vip-536",
+        "[Global]新加坡-vip-537",
+        "[Global]越南-vip-138",
+        "[Global]越南-vip-239",
+        "[Global]德国-vip-340",
+        "[Global]德国-vip-441",
+        "[Global]英国-vip-245",
+        "[Global]香港-vip-446",
+        "[Global]英国-vip-347",
+        "[Global]英国-vip-448",
+        "[Global]德国-vip-549"
       ],
       "url": "http://www.gstatic.com/generate_204",
       "interval": "5m"
