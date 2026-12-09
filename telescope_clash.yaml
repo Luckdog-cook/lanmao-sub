@@ -23,7 +23,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -34,7 +34,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -45,106 +45,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2262
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35001
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2266
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35004
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2302
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35055
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2347
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35092
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2354
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35151
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2365
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35232
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2375
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35267
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2376
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35268
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2379
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35292
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -155,7 +56,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -166,7 +67,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -177,7 +78,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -188,7 +89,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -199,7 +100,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -210,7 +111,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -221,7 +122,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -232,95 +133,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2585
-  type: ssr
-  server: r-003.telescopes.work
-  port: 35001
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2586
-  type: ssr
-  server: r-003.telescopes.work
-  port: 35092
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2587
-  type: ssr
-  server: r-003.telescopes.work
-  port: 35292
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2588
-  type: ssr
-  server: r-003.telescopes.work
-  port: 35055
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2589
-  type: ssr
-  server: r-003.telescopes.work
-  port: 35151
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2590
-  type: ssr
-  server: r-003.telescopes.work
-  port: 35004
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2591
-  type: ssr
-  server: r-003.telescopes.work
-  port: 35267
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇰香港_R_2592
-  type: ssr
-  server: r-003.telescopes.work
-  port: 35268
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -331,7 +144,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -342,7 +155,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -353,18 +166,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇹🇼台湾省_R_2157
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35245
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -375,73 +177,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇹🇼台湾省_R_2245
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35347
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇹🇼台湾省_R_2292
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35046
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇹🇼台湾省_R_2294
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35046
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇹🇼台湾省_R_2338
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35237
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇹🇼台湾省_R_2367
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35237
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇹🇼台湾省_R_2370
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35245
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -452,7 +188,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -463,7 +199,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -474,18 +210,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇹🇼台湾省_R_2517
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35347
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -496,62 +221,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇲🇴澳门_R_2384
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35324
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇲🇴澳门_R_2385
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35325
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇲🇴澳门_R_2386
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35326
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇲🇴澳门_R_2387
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35327
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇲🇴澳门_R_2388
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35328
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -562,7 +232,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -573,7 +243,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -584,7 +254,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -595,7 +265,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -606,29 +276,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇯🇵日本_D_369
-  type: ssr
-  server: jp-007.telescopeclothing.com
-  port: 35369
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇯🇵日本_R_2160
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35249
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -639,7 +287,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -650,62 +298,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇯🇵日本_R_2332
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35085
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇯🇵日本_R_2345
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35085
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇯🇵日本_R_2371
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35246
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇯🇵日本_R_2372
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35249
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇯🇵日本_R_2391
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35346
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -716,7 +309,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -727,29 +320,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇯🇵日本_R_2501
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35246
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇯🇵日本_R_2516
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35346
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -760,29 +331,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇯🇵日本_R_2582
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35359
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇯🇵日本_R_2583
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35359
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -793,40 +342,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇸🇬新加坡_R_2252
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35272
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇸🇬新加坡_R_2282
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35026
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇸🇬新加坡_R_2298
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35051
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -837,7 +353,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -848,62 +364,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇸🇬新加坡_R_2593
-  type: ssr
-  server: r-003.telescopes.work
-  port: 35026
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇸🇬新加坡_R_2594
-  type: ssr
-  server: r-003.telescopes.work
-  port: 35051
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇸🇬新加坡_R_2595
-  type: ssr
-  server: r-003.telescopes.work
-  port: 35272
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_D_365
-  type: ssr
-  server: us-09.telescopeclothing.com
-  port: 35365
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2156
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35009
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -914,106 +375,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2231
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35345
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2240
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35320
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2270
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35009
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2339
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35273
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2340
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35173
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2350
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35103
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2355
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35173
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2377
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35273
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2390
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35345
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1024,7 +386,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1035,7 +397,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1046,7 +408,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1057,7 +419,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1068,40 +430,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2492
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35103
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2512
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35320
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2572
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35362
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1112,29 +441,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2574
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35362
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2576
-  type: ssr
-  server: tmp-001.telescopes.work
-  port: 35357
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1145,40 +452,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇸美国_R_2578
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35357
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇰🇷韩国_R_2256
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35317
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇰🇷韩国_R_2349
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35101
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1189,7 +463,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1200,7 +474,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1211,29 +485,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇨🇦加拿大_R_2343
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35068
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇨🇦加拿大_R_2351
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35105
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1244,7 +496,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1255,29 +507,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇬🇧英国_R_2250
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35285
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇬🇧英国_R_2374
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35265
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1288,29 +518,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇦🇺澳大利亚_R_2290
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35038
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇦🇺澳大利亚_R_2380
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35293
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1321,7 +529,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1332,18 +540,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇩🇪德国_D_364
-  type: ssr
-  server: de-02.telescopeclothing.com
-  port: 35364
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1354,29 +551,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇩🇪德国_R_2306
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35057
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇦🇪迪拜_R_2364
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35230
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1387,18 +562,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇦🇷阿根廷_R_2246
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35121
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1409,7 +573,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1420,18 +584,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇦🇿阿塞拜疆_R_2352
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35128
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1442,29 +595,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇧🇬保加利亚_R_2357
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35180
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇧🇷巴西_R_2249
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35243
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1475,18 +606,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇨🇭瑞士_R_2368
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35241
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1497,18 +617,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇪🇪爱沙尼亚_R_2353
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35137
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1519,18 +628,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇪🇬埃及_R_2392
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35353
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1541,7 +639,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1552,29 +650,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇪🇸西班牙_R_2358
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35182
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇫🇷法国_R_2274
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35014
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1585,18 +661,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇭🇺匈牙利_R_2363
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35209
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1607,18 +672,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇮🇩印度尼西亚_R_2361
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35197
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1629,18 +683,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇮🇪爱尔兰_R_2346
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35090
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1651,7 +694,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1662,29 +705,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇮🇱以色列_R_2360
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35185
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇮🇳印度_R_2253
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35093
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1695,18 +716,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇮🇶伊拉克_R_2244
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35289
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1717,7 +727,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1728,29 +738,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇮🇸冰岛_R_2356
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35179
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇮🇹意大利_R_2362
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35208
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1761,18 +749,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇰🇭柬埔寨_R_2366
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35234
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1783,18 +760,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇰🇿哈萨克斯坦_R_2251
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35286
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1805,18 +771,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇲🇲缅甸_R_2248
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35263
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1827,7 +782,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1838,29 +793,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇲🇽墨西哥_R_2378
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35290
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇲🇾马来西亚_R_2382
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35304
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1871,18 +804,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇳🇱荷兰_R_2278
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35020
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1893,18 +815,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇳🇵尼泊尔_R_2243
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35288
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1915,18 +826,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇵🇭菲律宾_R_2286
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35033
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1937,18 +837,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇵🇹葡萄牙_R_2381
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35302
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1959,18 +848,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇶🇦卡塔尔_R_2255
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35318
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -1981,18 +859,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇷🇺俄罗斯_R_2389
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35329
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -2003,18 +870,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇸🇦沙特_R_2257
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35319
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -2025,18 +881,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇸🇪瑞典_R_2344
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35071
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -2047,29 +892,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇹🇭泰国_R_2254
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35240
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇹🇭泰国_R_2341
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35354
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -2080,7 +903,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -2091,18 +914,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇹🇷土耳其_R_2342
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35067
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -2113,7 +925,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -2124,18 +936,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇺🇦乌克兰_R_2359
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35183
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -2146,7 +947,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -2157,40 +958,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇻🇳越南_R_2310
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35066
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇻🇳越南_R_2373
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35261
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇻🇳越南_R_2383
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35315
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -2201,18 +969,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
-  obfs: tls1.2_ticket_auth
-  obfs-param: ajax.microsoft.com
-  udp: true
-- name: 🇿🇦南非_R_2369
-  type: ssr
-  server: 005-01.telescopes.work
-  port: 35244
-  cipher: aes-256-cfb
-  password: hGkQ6915tD
-  protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -2223,7 +980,7 @@ proxies:
   cipher: aes-256-cfb
   password: hGkQ6915tD
   protocol: auth_aes128_md5
-  protocol-param: 1363642:edbf0e3e7b
+  protocol-param: 1364036:15dead7271
   obfs: tls1.2_ticket_auth
   obfs-param: ajax.microsoft.com
   udp: true
@@ -2235,15 +992,6 @@ proxy-groups:
   - 🇭🇰香港_D_232
   - 🇭🇰香港_D_367
   - 🇭🇰香港_R_2178
-  - 🇭🇰香港_R_2262
-  - 🇭🇰香港_R_2266
-  - 🇭🇰香港_R_2302
-  - 🇭🇰香港_R_2347
-  - 🇭🇰香港_R_2354
-  - 🇭🇰香港_R_2365
-  - 🇭🇰香港_R_2375
-  - 🇭🇰香港_R_2376
-  - 🇭🇰香港_R_2379
   - 🇭🇰香港_R_2426
   - 🇭🇰香港_R_2427
   - 🇭🇰香港_R_2434
@@ -2252,186 +1000,82 @@ proxy-groups:
   - 🇭🇰香港_R_2453
   - 🇭🇰香港_R_2463
   - 🇭🇰香港_R_2464
-  - 🇭🇰香港_R_2585
-  - 🇭🇰香港_R_2586
-  - 🇭🇰香港_R_2587
-  - 🇭🇰香港_R_2588
-  - 🇭🇰香港_R_2589
-  - 🇭🇰香港_R_2590
-  - 🇭🇰香港_R_2591
-  - 🇭🇰香港_R_2592
   - 🇹🇼台湾省_D_237
   - 🇹🇼台湾省_D_245
   - 🇹🇼台湾省_D_46
-  - 🇹🇼台湾省_R_2157
   - 🇹🇼台湾省_R_2186
-  - 🇹🇼台湾省_R_2245
-  - 🇹🇼台湾省_R_2292
-  - 🇹🇼台湾省_R_2294
-  - 🇹🇼台湾省_R_2338
-  - 🇹🇼台湾省_R_2367
-  - 🇹🇼台湾省_R_2370
   - 🇹🇼台湾省_R_2455
   - 🇹🇼台湾省_R_2460
   - 🇹🇼台湾省_R_2486
-  - 🇹🇼台湾省_R_2517
   - 🇲🇴澳门_R_2221
-  - 🇲🇴澳门_R_2384
-  - 🇲🇴澳门_R_2385
-  - 🇲🇴澳门_R_2386
-  - 🇲🇴澳门_R_2387
-  - 🇲🇴澳门_R_2388
   - 🇲🇴澳门_R_2479
   - 🇲🇴澳门_R_2480
   - 🇲🇴澳门_R_2481
   - 🇲🇴澳门_R_2482
   - 🇯🇵日本_D_366
-  - 🇯🇵日本_D_369
-  - 🇯🇵日本_R_2160
   - 🇯🇵日本_R_2180
   - 🇯🇵日本_R_2232
-  - 🇯🇵日本_R_2332
-  - 🇯🇵日本_R_2345
-  - 🇯🇵日本_R_2371
-  - 🇯🇵日本_R_2372
-  - 🇯🇵日本_R_2391
   - 🇯🇵日本_R_2437
   - 🇯🇵日本_R_2461
-  - 🇯🇵日本_R_2501
-  - 🇯🇵日本_R_2516
   - 🇯🇵日本_R_2581
-  - 🇯🇵日本_R_2582
-  - 🇯🇵日本_R_2583
   - 🇸🇬新加坡_R_2176
-  - 🇸🇬新加坡_R_2252
-  - 🇸🇬新加坡_R_2282
-  - 🇸🇬新加坡_R_2298
   - 🇸🇬新加坡_R_2431
   - 🇸🇬新加坡_R_2465
-  - 🇸🇬新加坡_R_2593
-  - 🇸🇬新加坡_R_2594
-  - 🇸🇬新加坡_R_2595
-  - 🇺🇸美国_D_365
-  - 🇺🇸美国_R_2156
   - 🇺🇸美国_R_2177
-  - 🇺🇸美国_R_2231
-  - 🇺🇸美国_R_2240
-  - 🇺🇸美国_R_2270
-  - 🇺🇸美国_R_2339
-  - 🇺🇸美国_R_2340
-  - 🇺🇸美国_R_2350
-  - 🇺🇸美国_R_2355
-  - 🇺🇸美国_R_2377
-  - 🇺🇸美国_R_2390
   - 🇺🇸美国_R_2428
   - 🇺🇸美国_R_2447
   - 🇺🇸美国_R_2466
   - 🇺🇸美国_R_2478
   - 🇺🇸美国_R_2485
-  - 🇺🇸美国_R_2492
-  - 🇺🇸美国_R_2512
-  - 🇺🇸美国_R_2572
   - 🇺🇸美国_R_2573
-  - 🇺🇸美国_R_2574
-  - 🇺🇸美国_R_2576
   - 🇺🇸美国_R_2577
-  - 🇺🇸美国_R_2578
-  - 🇰🇷韩国_R_2256
-  - 🇰🇷韩国_R_2349
   - 🇰🇷韩国_R_2442
   - 🇰🇷韩国_R_2475
   - 🇨🇦加拿大_R_2175
-  - 🇨🇦加拿大_R_2343
-  - 🇨🇦加拿大_R_2351
   - 🇨🇦加拿大_R_2443
   - 🇬🇧英国_R_2208
-  - 🇬🇧英国_R_2250
-  - 🇬🇧英国_R_2374
   - 🇬🇧英国_R_2467
-  - 🇦🇺澳大利亚_R_2290
-  - 🇦🇺澳大利亚_R_2380
   - 🇦🇺澳大利亚_R_2433
   - 🇦🇺澳大利亚_R_2471
-  - 🇩🇪德国_D_364
   - 🇩🇪德国_R_2173
-  - 🇩🇪德国_R_2306
-  - 🇦🇪迪拜_R_2364
   - 🇦🇪迪拜_R_2451
-  - 🇦🇷阿根廷_R_2246
   - 🇦🇷阿根廷_R_2444
   - 🇦🇿阿塞拜疆_R_2172
-  - 🇦🇿阿塞拜疆_R_2352
   - 🇧🇬保加利亚_R_2169
-  - 🇧🇬保加利亚_R_2357
-  - 🇧🇷巴西_R_2249
   - 🇧🇷巴西_R_2458
-  - 🇨🇭瑞士_R_2368
   - 🇨🇭瑞士_R_2457
-  - 🇪🇪爱沙尼亚_R_2353
   - 🇪🇪爱沙尼亚_R_2445
-  - 🇪🇬埃及_R_2392
   - 🇪🇬埃及_R_2487
   - 🇪🇸西班牙_R_2168
-  - 🇪🇸西班牙_R_2358
-  - 🇫🇷法国_R_2274
   - 🇫🇷法国_R_2429
-  - 🇭🇺匈牙利_R_2363
   - 🇭🇺匈牙利_R_2450
-  - 🇮🇩印度尼西亚_R_2361
   - 🇮🇩印度尼西亚_R_2448
-  - 🇮🇪爱尔兰_R_2346
   - 🇮🇪爱尔兰_R_2438
   - 🇮🇱以色列_R_2166
-  - 🇮🇱以色列_R_2360
-  - 🇮🇳印度_R_2253
   - 🇮🇳印度_R_2440
-  - 🇮🇶伊拉克_R_2244
   - 🇮🇶伊拉克_R_2470
   - 🇮🇸冰岛_R_2170
-  - 🇮🇸冰岛_R_2356
-  - 🇮🇹意大利_R_2362
   - 🇮🇹意大利_R_2449
-  - 🇰🇭柬埔寨_R_2366
   - 🇰🇭柬埔寨_R_2454
-  - 🇰🇿哈萨克斯坦_R_2251
   - 🇰🇿哈萨克斯坦_R_2468
-  - 🇲🇲缅甸_R_2248
   - 🇲🇲缅甸_R_2462
   - 🇲🇽墨西哥_R_2181
-  - 🇲🇽墨西哥_R_2378
-  - 🇲🇾马来西亚_R_2382
   - 🇲🇾马来西亚_R_2473
-  - 🇳🇱荷兰_R_2278
   - 🇳🇱荷兰_R_2430
-  - 🇳🇵尼泊尔_R_2243
   - 🇳🇵尼泊尔_R_2469
-  - 🇵🇭菲律宾_R_2286
   - 🇵🇭菲律宾_R_2432
-  - 🇵🇹葡萄牙_R_2381
   - 🇵🇹葡萄牙_R_2472
-  - 🇶🇦卡塔尔_R_2255
   - 🇶🇦卡塔尔_R_2476
-  - 🇷🇺俄罗斯_R_2389
   - 🇷🇺俄罗斯_R_2483
-  - 🇸🇦沙特_R_2257
   - 🇸🇦沙特_R_2477
-  - 🇸🇪瑞典_R_2344
   - 🇸🇪瑞典_R_2436
-  - 🇹🇭泰国_R_2254
-  - 🇹🇭泰国_R_2341
   - 🇹🇭泰国_R_2456
   - 🇹🇭泰国_R_2488
-  - 🇹🇷土耳其_R_2342
   - 🇹🇷土耳其_R_2435
   - 🇺🇦乌克兰_R_2167
-  - 🇺🇦乌克兰_R_2359
   - 🇻🇳越南_R_2185
   - 🇻🇳越南_R_2209
-  - 🇻🇳越南_R_2310
-  - 🇻🇳越南_R_2373
-  - 🇻🇳越南_R_2383
   - 🇻🇳越南_R_2474
-  - 🇿🇦南非_R_2369
   - 🇿🇦南非_R_2459
 - name: ♻️ 自动选择
   type: url-test
@@ -2442,15 +1086,6 @@ proxy-groups:
   - 🇭🇰香港_D_232
   - 🇭🇰香港_D_367
   - 🇭🇰香港_R_2178
-  - 🇭🇰香港_R_2262
-  - 🇭🇰香港_R_2266
-  - 🇭🇰香港_R_2302
-  - 🇭🇰香港_R_2347
-  - 🇭🇰香港_R_2354
-  - 🇭🇰香港_R_2365
-  - 🇭🇰香港_R_2375
-  - 🇭🇰香港_R_2376
-  - 🇭🇰香港_R_2379
   - 🇭🇰香港_R_2426
   - 🇭🇰香港_R_2427
   - 🇭🇰香港_R_2434
@@ -2459,186 +1094,82 @@ proxy-groups:
   - 🇭🇰香港_R_2453
   - 🇭🇰香港_R_2463
   - 🇭🇰香港_R_2464
-  - 🇭🇰香港_R_2585
-  - 🇭🇰香港_R_2586
-  - 🇭🇰香港_R_2587
-  - 🇭🇰香港_R_2588
-  - 🇭🇰香港_R_2589
-  - 🇭🇰香港_R_2590
-  - 🇭🇰香港_R_2591
-  - 🇭🇰香港_R_2592
   - 🇹🇼台湾省_D_237
   - 🇹🇼台湾省_D_245
   - 🇹🇼台湾省_D_46
-  - 🇹🇼台湾省_R_2157
   - 🇹🇼台湾省_R_2186
-  - 🇹🇼台湾省_R_2245
-  - 🇹🇼台湾省_R_2292
-  - 🇹🇼台湾省_R_2294
-  - 🇹🇼台湾省_R_2338
-  - 🇹🇼台湾省_R_2367
-  - 🇹🇼台湾省_R_2370
   - 🇹🇼台湾省_R_2455
   - 🇹🇼台湾省_R_2460
   - 🇹🇼台湾省_R_2486
-  - 🇹🇼台湾省_R_2517
   - 🇲🇴澳门_R_2221
-  - 🇲🇴澳门_R_2384
-  - 🇲🇴澳门_R_2385
-  - 🇲🇴澳门_R_2386
-  - 🇲🇴澳门_R_2387
-  - 🇲🇴澳门_R_2388
   - 🇲🇴澳门_R_2479
   - 🇲🇴澳门_R_2480
   - 🇲🇴澳门_R_2481
   - 🇲🇴澳门_R_2482
   - 🇯🇵日本_D_366
-  - 🇯🇵日本_D_369
-  - 🇯🇵日本_R_2160
   - 🇯🇵日本_R_2180
   - 🇯🇵日本_R_2232
-  - 🇯🇵日本_R_2332
-  - 🇯🇵日本_R_2345
-  - 🇯🇵日本_R_2371
-  - 🇯🇵日本_R_2372
-  - 🇯🇵日本_R_2391
   - 🇯🇵日本_R_2437
   - 🇯🇵日本_R_2461
-  - 🇯🇵日本_R_2501
-  - 🇯🇵日本_R_2516
   - 🇯🇵日本_R_2581
-  - 🇯🇵日本_R_2582
-  - 🇯🇵日本_R_2583
   - 🇸🇬新加坡_R_2176
-  - 🇸🇬新加坡_R_2252
-  - 🇸🇬新加坡_R_2282
-  - 🇸🇬新加坡_R_2298
   - 🇸🇬新加坡_R_2431
   - 🇸🇬新加坡_R_2465
-  - 🇸🇬新加坡_R_2593
-  - 🇸🇬新加坡_R_2594
-  - 🇸🇬新加坡_R_2595
-  - 🇺🇸美国_D_365
-  - 🇺🇸美国_R_2156
   - 🇺🇸美国_R_2177
-  - 🇺🇸美国_R_2231
-  - 🇺🇸美国_R_2240
-  - 🇺🇸美国_R_2270
-  - 🇺🇸美国_R_2339
-  - 🇺🇸美国_R_2340
-  - 🇺🇸美国_R_2350
-  - 🇺🇸美国_R_2355
-  - 🇺🇸美国_R_2377
-  - 🇺🇸美国_R_2390
   - 🇺🇸美国_R_2428
   - 🇺🇸美国_R_2447
   - 🇺🇸美国_R_2466
   - 🇺🇸美国_R_2478
   - 🇺🇸美国_R_2485
-  - 🇺🇸美国_R_2492
-  - 🇺🇸美国_R_2512
-  - 🇺🇸美国_R_2572
   - 🇺🇸美国_R_2573
-  - 🇺🇸美国_R_2574
-  - 🇺🇸美国_R_2576
   - 🇺🇸美国_R_2577
-  - 🇺🇸美国_R_2578
-  - 🇰🇷韩国_R_2256
-  - 🇰🇷韩国_R_2349
   - 🇰🇷韩国_R_2442
   - 🇰🇷韩国_R_2475
   - 🇨🇦加拿大_R_2175
-  - 🇨🇦加拿大_R_2343
-  - 🇨🇦加拿大_R_2351
   - 🇨🇦加拿大_R_2443
   - 🇬🇧英国_R_2208
-  - 🇬🇧英国_R_2250
-  - 🇬🇧英国_R_2374
   - 🇬🇧英国_R_2467
-  - 🇦🇺澳大利亚_R_2290
-  - 🇦🇺澳大利亚_R_2380
   - 🇦🇺澳大利亚_R_2433
   - 🇦🇺澳大利亚_R_2471
-  - 🇩🇪德国_D_364
   - 🇩🇪德国_R_2173
-  - 🇩🇪德国_R_2306
-  - 🇦🇪迪拜_R_2364
   - 🇦🇪迪拜_R_2451
-  - 🇦🇷阿根廷_R_2246
   - 🇦🇷阿根廷_R_2444
   - 🇦🇿阿塞拜疆_R_2172
-  - 🇦🇿阿塞拜疆_R_2352
   - 🇧🇬保加利亚_R_2169
-  - 🇧🇬保加利亚_R_2357
-  - 🇧🇷巴西_R_2249
   - 🇧🇷巴西_R_2458
-  - 🇨🇭瑞士_R_2368
   - 🇨🇭瑞士_R_2457
-  - 🇪🇪爱沙尼亚_R_2353
   - 🇪🇪爱沙尼亚_R_2445
-  - 🇪🇬埃及_R_2392
   - 🇪🇬埃及_R_2487
   - 🇪🇸西班牙_R_2168
-  - 🇪🇸西班牙_R_2358
-  - 🇫🇷法国_R_2274
   - 🇫🇷法国_R_2429
-  - 🇭🇺匈牙利_R_2363
   - 🇭🇺匈牙利_R_2450
-  - 🇮🇩印度尼西亚_R_2361
   - 🇮🇩印度尼西亚_R_2448
-  - 🇮🇪爱尔兰_R_2346
   - 🇮🇪爱尔兰_R_2438
   - 🇮🇱以色列_R_2166
-  - 🇮🇱以色列_R_2360
-  - 🇮🇳印度_R_2253
   - 🇮🇳印度_R_2440
-  - 🇮🇶伊拉克_R_2244
   - 🇮🇶伊拉克_R_2470
   - 🇮🇸冰岛_R_2170
-  - 🇮🇸冰岛_R_2356
-  - 🇮🇹意大利_R_2362
   - 🇮🇹意大利_R_2449
-  - 🇰🇭柬埔寨_R_2366
   - 🇰🇭柬埔寨_R_2454
-  - 🇰🇿哈萨克斯坦_R_2251
   - 🇰🇿哈萨克斯坦_R_2468
-  - 🇲🇲缅甸_R_2248
   - 🇲🇲缅甸_R_2462
   - 🇲🇽墨西哥_R_2181
-  - 🇲🇽墨西哥_R_2378
-  - 🇲🇾马来西亚_R_2382
   - 🇲🇾马来西亚_R_2473
-  - 🇳🇱荷兰_R_2278
   - 🇳🇱荷兰_R_2430
-  - 🇳🇵尼泊尔_R_2243
   - 🇳🇵尼泊尔_R_2469
-  - 🇵🇭菲律宾_R_2286
   - 🇵🇭菲律宾_R_2432
-  - 🇵🇹葡萄牙_R_2381
   - 🇵🇹葡萄牙_R_2472
-  - 🇶🇦卡塔尔_R_2255
   - 🇶🇦卡塔尔_R_2476
-  - 🇷🇺俄罗斯_R_2389
   - 🇷🇺俄罗斯_R_2483
-  - 🇸🇦沙特_R_2257
   - 🇸🇦沙特_R_2477
-  - 🇸🇪瑞典_R_2344
   - 🇸🇪瑞典_R_2436
-  - 🇹🇭泰国_R_2254
-  - 🇹🇭泰国_R_2341
   - 🇹🇭泰国_R_2456
   - 🇹🇭泰国_R_2488
-  - 🇹🇷土耳其_R_2342
   - 🇹🇷土耳其_R_2435
   - 🇺🇦乌克兰_R_2167
-  - 🇺🇦乌克兰_R_2359
   - 🇻🇳越南_R_2185
   - 🇻🇳越南_R_2209
-  - 🇻🇳越南_R_2310
-  - 🇻🇳越南_R_2373
-  - 🇻🇳越南_R_2383
   - 🇻🇳越南_R_2474
-  - 🇿🇦南非_R_2369
   - 🇿🇦南非_R_2459
 - name: 🐟 漏网之鱼
   type: select
@@ -2649,15 +1180,6 @@ proxy-groups:
   - 🇭🇰香港_D_232
   - 🇭🇰香港_D_367
   - 🇭🇰香港_R_2178
-  - 🇭🇰香港_R_2262
-  - 🇭🇰香港_R_2266
-  - 🇭🇰香港_R_2302
-  - 🇭🇰香港_R_2347
-  - 🇭🇰香港_R_2354
-  - 🇭🇰香港_R_2365
-  - 🇭🇰香港_R_2375
-  - 🇭🇰香港_R_2376
-  - 🇭🇰香港_R_2379
   - 🇭🇰香港_R_2426
   - 🇭🇰香港_R_2427
   - 🇭🇰香港_R_2434
@@ -2666,186 +1188,82 @@ proxy-groups:
   - 🇭🇰香港_R_2453
   - 🇭🇰香港_R_2463
   - 🇭🇰香港_R_2464
-  - 🇭🇰香港_R_2585
-  - 🇭🇰香港_R_2586
-  - 🇭🇰香港_R_2587
-  - 🇭🇰香港_R_2588
-  - 🇭🇰香港_R_2589
-  - 🇭🇰香港_R_2590
-  - 🇭🇰香港_R_2591
-  - 🇭🇰香港_R_2592
   - 🇹🇼台湾省_D_237
   - 🇹🇼台湾省_D_245
   - 🇹🇼台湾省_D_46
-  - 🇹🇼台湾省_R_2157
   - 🇹🇼台湾省_R_2186
-  - 🇹🇼台湾省_R_2245
-  - 🇹🇼台湾省_R_2292
-  - 🇹🇼台湾省_R_2294
-  - 🇹🇼台湾省_R_2338
-  - 🇹🇼台湾省_R_2367
-  - 🇹🇼台湾省_R_2370
   - 🇹🇼台湾省_R_2455
   - 🇹🇼台湾省_R_2460
   - 🇹🇼台湾省_R_2486
-  - 🇹🇼台湾省_R_2517
   - 🇲🇴澳门_R_2221
-  - 🇲🇴澳门_R_2384
-  - 🇲🇴澳门_R_2385
-  - 🇲🇴澳门_R_2386
-  - 🇲🇴澳门_R_2387
-  - 🇲🇴澳门_R_2388
   - 🇲🇴澳门_R_2479
   - 🇲🇴澳门_R_2480
   - 🇲🇴澳门_R_2481
   - 🇲🇴澳门_R_2482
   - 🇯🇵日本_D_366
-  - 🇯🇵日本_D_369
-  - 🇯🇵日本_R_2160
   - 🇯🇵日本_R_2180
   - 🇯🇵日本_R_2232
-  - 🇯🇵日本_R_2332
-  - 🇯🇵日本_R_2345
-  - 🇯🇵日本_R_2371
-  - 🇯🇵日本_R_2372
-  - 🇯🇵日本_R_2391
   - 🇯🇵日本_R_2437
   - 🇯🇵日本_R_2461
-  - 🇯🇵日本_R_2501
-  - 🇯🇵日本_R_2516
   - 🇯🇵日本_R_2581
-  - 🇯🇵日本_R_2582
-  - 🇯🇵日本_R_2583
   - 🇸🇬新加坡_R_2176
-  - 🇸🇬新加坡_R_2252
-  - 🇸🇬新加坡_R_2282
-  - 🇸🇬新加坡_R_2298
   - 🇸🇬新加坡_R_2431
   - 🇸🇬新加坡_R_2465
-  - 🇸🇬新加坡_R_2593
-  - 🇸🇬新加坡_R_2594
-  - 🇸🇬新加坡_R_2595
-  - 🇺🇸美国_D_365
-  - 🇺🇸美国_R_2156
   - 🇺🇸美国_R_2177
-  - 🇺🇸美国_R_2231
-  - 🇺🇸美国_R_2240
-  - 🇺🇸美国_R_2270
-  - 🇺🇸美国_R_2339
-  - 🇺🇸美国_R_2340
-  - 🇺🇸美国_R_2350
-  - 🇺🇸美国_R_2355
-  - 🇺🇸美国_R_2377
-  - 🇺🇸美国_R_2390
   - 🇺🇸美国_R_2428
   - 🇺🇸美国_R_2447
   - 🇺🇸美国_R_2466
   - 🇺🇸美国_R_2478
   - 🇺🇸美国_R_2485
-  - 🇺🇸美国_R_2492
-  - 🇺🇸美国_R_2512
-  - 🇺🇸美国_R_2572
   - 🇺🇸美国_R_2573
-  - 🇺🇸美国_R_2574
-  - 🇺🇸美国_R_2576
   - 🇺🇸美国_R_2577
-  - 🇺🇸美国_R_2578
-  - 🇰🇷韩国_R_2256
-  - 🇰🇷韩国_R_2349
   - 🇰🇷韩国_R_2442
   - 🇰🇷韩国_R_2475
   - 🇨🇦加拿大_R_2175
-  - 🇨🇦加拿大_R_2343
-  - 🇨🇦加拿大_R_2351
   - 🇨🇦加拿大_R_2443
   - 🇬🇧英国_R_2208
-  - 🇬🇧英国_R_2250
-  - 🇬🇧英国_R_2374
   - 🇬🇧英国_R_2467
-  - 🇦🇺澳大利亚_R_2290
-  - 🇦🇺澳大利亚_R_2380
   - 🇦🇺澳大利亚_R_2433
   - 🇦🇺澳大利亚_R_2471
-  - 🇩🇪德国_D_364
   - 🇩🇪德国_R_2173
-  - 🇩🇪德国_R_2306
-  - 🇦🇪迪拜_R_2364
   - 🇦🇪迪拜_R_2451
-  - 🇦🇷阿根廷_R_2246
   - 🇦🇷阿根廷_R_2444
   - 🇦🇿阿塞拜疆_R_2172
-  - 🇦🇿阿塞拜疆_R_2352
   - 🇧🇬保加利亚_R_2169
-  - 🇧🇬保加利亚_R_2357
-  - 🇧🇷巴西_R_2249
   - 🇧🇷巴西_R_2458
-  - 🇨🇭瑞士_R_2368
   - 🇨🇭瑞士_R_2457
-  - 🇪🇪爱沙尼亚_R_2353
   - 🇪🇪爱沙尼亚_R_2445
-  - 🇪🇬埃及_R_2392
   - 🇪🇬埃及_R_2487
   - 🇪🇸西班牙_R_2168
-  - 🇪🇸西班牙_R_2358
-  - 🇫🇷法国_R_2274
   - 🇫🇷法国_R_2429
-  - 🇭🇺匈牙利_R_2363
   - 🇭🇺匈牙利_R_2450
-  - 🇮🇩印度尼西亚_R_2361
   - 🇮🇩印度尼西亚_R_2448
-  - 🇮🇪爱尔兰_R_2346
   - 🇮🇪爱尔兰_R_2438
   - 🇮🇱以色列_R_2166
-  - 🇮🇱以色列_R_2360
-  - 🇮🇳印度_R_2253
   - 🇮🇳印度_R_2440
-  - 🇮🇶伊拉克_R_2244
   - 🇮🇶伊拉克_R_2470
   - 🇮🇸冰岛_R_2170
-  - 🇮🇸冰岛_R_2356
-  - 🇮🇹意大利_R_2362
   - 🇮🇹意大利_R_2449
-  - 🇰🇭柬埔寨_R_2366
   - 🇰🇭柬埔寨_R_2454
-  - 🇰🇿哈萨克斯坦_R_2251
   - 🇰🇿哈萨克斯坦_R_2468
-  - 🇲🇲缅甸_R_2248
   - 🇲🇲缅甸_R_2462
   - 🇲🇽墨西哥_R_2181
-  - 🇲🇽墨西哥_R_2378
-  - 🇲🇾马来西亚_R_2382
   - 🇲🇾马来西亚_R_2473
-  - 🇳🇱荷兰_R_2278
   - 🇳🇱荷兰_R_2430
-  - 🇳🇵尼泊尔_R_2243
   - 🇳🇵尼泊尔_R_2469
-  - 🇵🇭菲律宾_R_2286
   - 🇵🇭菲律宾_R_2432
-  - 🇵🇹葡萄牙_R_2381
   - 🇵🇹葡萄牙_R_2472
-  - 🇶🇦卡塔尔_R_2255
   - 🇶🇦卡塔尔_R_2476
-  - 🇷🇺俄罗斯_R_2389
   - 🇷🇺俄罗斯_R_2483
-  - 🇸🇦沙特_R_2257
   - 🇸🇦沙特_R_2477
-  - 🇸🇪瑞典_R_2344
   - 🇸🇪瑞典_R_2436
-  - 🇹🇭泰国_R_2254
-  - 🇹🇭泰国_R_2341
   - 🇹🇭泰国_R_2456
   - 🇹🇭泰国_R_2488
-  - 🇹🇷土耳其_R_2342
   - 🇹🇷土耳其_R_2435
   - 🇺🇦乌克兰_R_2167
-  - 🇺🇦乌克兰_R_2359
   - 🇻🇳越南_R_2185
   - 🇻🇳越南_R_2209
-  - 🇻🇳越南_R_2310
-  - 🇻🇳越南_R_2373
-  - 🇻🇳越南_R_2383
   - 🇻🇳越南_R_2474
-  - 🇿🇦南非_R_2369
   - 🇿🇦南非_R_2459
 - name: 🛑 广告拦截
   type: select
@@ -2857,15 +1275,6 @@ proxy-groups:
   - 🇭🇰香港_D_232
   - 🇭🇰香港_D_367
   - 🇭🇰香港_R_2178
-  - 🇭🇰香港_R_2262
-  - 🇭🇰香港_R_2266
-  - 🇭🇰香港_R_2302
-  - 🇭🇰香港_R_2347
-  - 🇭🇰香港_R_2354
-  - 🇭🇰香港_R_2365
-  - 🇭🇰香港_R_2375
-  - 🇭🇰香港_R_2376
-  - 🇭🇰香港_R_2379
   - 🇭🇰香港_R_2426
   - 🇭🇰香港_R_2427
   - 🇭🇰香港_R_2434
@@ -2874,186 +1283,82 @@ proxy-groups:
   - 🇭🇰香港_R_2453
   - 🇭🇰香港_R_2463
   - 🇭🇰香港_R_2464
-  - 🇭🇰香港_R_2585
-  - 🇭🇰香港_R_2586
-  - 🇭🇰香港_R_2587
-  - 🇭🇰香港_R_2588
-  - 🇭🇰香港_R_2589
-  - 🇭🇰香港_R_2590
-  - 🇭🇰香港_R_2591
-  - 🇭🇰香港_R_2592
   - 🇹🇼台湾省_D_237
   - 🇹🇼台湾省_D_245
   - 🇹🇼台湾省_D_46
-  - 🇹🇼台湾省_R_2157
   - 🇹🇼台湾省_R_2186
-  - 🇹🇼台湾省_R_2245
-  - 🇹🇼台湾省_R_2292
-  - 🇹🇼台湾省_R_2294
-  - 🇹🇼台湾省_R_2338
-  - 🇹🇼台湾省_R_2367
-  - 🇹🇼台湾省_R_2370
   - 🇹🇼台湾省_R_2455
   - 🇹🇼台湾省_R_2460
   - 🇹🇼台湾省_R_2486
-  - 🇹🇼台湾省_R_2517
   - 🇲🇴澳门_R_2221
-  - 🇲🇴澳门_R_2384
-  - 🇲🇴澳门_R_2385
-  - 🇲🇴澳门_R_2386
-  - 🇲🇴澳门_R_2387
-  - 🇲🇴澳门_R_2388
   - 🇲🇴澳门_R_2479
   - 🇲🇴澳门_R_2480
   - 🇲🇴澳门_R_2481
   - 🇲🇴澳门_R_2482
   - 🇯🇵日本_D_366
-  - 🇯🇵日本_D_369
-  - 🇯🇵日本_R_2160
   - 🇯🇵日本_R_2180
   - 🇯🇵日本_R_2232
-  - 🇯🇵日本_R_2332
-  - 🇯🇵日本_R_2345
-  - 🇯🇵日本_R_2371
-  - 🇯🇵日本_R_2372
-  - 🇯🇵日本_R_2391
   - 🇯🇵日本_R_2437
   - 🇯🇵日本_R_2461
-  - 🇯🇵日本_R_2501
-  - 🇯🇵日本_R_2516
   - 🇯🇵日本_R_2581
-  - 🇯🇵日本_R_2582
-  - 🇯🇵日本_R_2583
   - 🇸🇬新加坡_R_2176
-  - 🇸🇬新加坡_R_2252
-  - 🇸🇬新加坡_R_2282
-  - 🇸🇬新加坡_R_2298
   - 🇸🇬新加坡_R_2431
   - 🇸🇬新加坡_R_2465
-  - 🇸🇬新加坡_R_2593
-  - 🇸🇬新加坡_R_2594
-  - 🇸🇬新加坡_R_2595
-  - 🇺🇸美国_D_365
-  - 🇺🇸美国_R_2156
   - 🇺🇸美国_R_2177
-  - 🇺🇸美国_R_2231
-  - 🇺🇸美国_R_2240
-  - 🇺🇸美国_R_2270
-  - 🇺🇸美国_R_2339
-  - 🇺🇸美国_R_2340
-  - 🇺🇸美国_R_2350
-  - 🇺🇸美国_R_2355
-  - 🇺🇸美国_R_2377
-  - 🇺🇸美国_R_2390
   - 🇺🇸美国_R_2428
   - 🇺🇸美国_R_2447
   - 🇺🇸美国_R_2466
   - 🇺🇸美国_R_2478
   - 🇺🇸美国_R_2485
-  - 🇺🇸美国_R_2492
-  - 🇺🇸美国_R_2512
-  - 🇺🇸美国_R_2572
   - 🇺🇸美国_R_2573
-  - 🇺🇸美国_R_2574
-  - 🇺🇸美国_R_2576
   - 🇺🇸美国_R_2577
-  - 🇺🇸美国_R_2578
-  - 🇰🇷韩国_R_2256
-  - 🇰🇷韩国_R_2349
   - 🇰🇷韩国_R_2442
   - 🇰🇷韩国_R_2475
   - 🇨🇦加拿大_R_2175
-  - 🇨🇦加拿大_R_2343
-  - 🇨🇦加拿大_R_2351
   - 🇨🇦加拿大_R_2443
   - 🇬🇧英国_R_2208
-  - 🇬🇧英国_R_2250
-  - 🇬🇧英国_R_2374
   - 🇬🇧英国_R_2467
-  - 🇦🇺澳大利亚_R_2290
-  - 🇦🇺澳大利亚_R_2380
   - 🇦🇺澳大利亚_R_2433
   - 🇦🇺澳大利亚_R_2471
-  - 🇩🇪德国_D_364
   - 🇩🇪德国_R_2173
-  - 🇩🇪德国_R_2306
-  - 🇦🇪迪拜_R_2364
   - 🇦🇪迪拜_R_2451
-  - 🇦🇷阿根廷_R_2246
   - 🇦🇷阿根廷_R_2444
   - 🇦🇿阿塞拜疆_R_2172
-  - 🇦🇿阿塞拜疆_R_2352
   - 🇧🇬保加利亚_R_2169
-  - 🇧🇬保加利亚_R_2357
-  - 🇧🇷巴西_R_2249
   - 🇧🇷巴西_R_2458
-  - 🇨🇭瑞士_R_2368
   - 🇨🇭瑞士_R_2457
-  - 🇪🇪爱沙尼亚_R_2353
   - 🇪🇪爱沙尼亚_R_2445
-  - 🇪🇬埃及_R_2392
   - 🇪🇬埃及_R_2487
   - 🇪🇸西班牙_R_2168
-  - 🇪🇸西班牙_R_2358
-  - 🇫🇷法国_R_2274
   - 🇫🇷法国_R_2429
-  - 🇭🇺匈牙利_R_2363
   - 🇭🇺匈牙利_R_2450
-  - 🇮🇩印度尼西亚_R_2361
   - 🇮🇩印度尼西亚_R_2448
-  - 🇮🇪爱尔兰_R_2346
   - 🇮🇪爱尔兰_R_2438
   - 🇮🇱以色列_R_2166
-  - 🇮🇱以色列_R_2360
-  - 🇮🇳印度_R_2253
   - 🇮🇳印度_R_2440
-  - 🇮🇶伊拉克_R_2244
   - 🇮🇶伊拉克_R_2470
   - 🇮🇸冰岛_R_2170
-  - 🇮🇸冰岛_R_2356
-  - 🇮🇹意大利_R_2362
   - 🇮🇹意大利_R_2449
-  - 🇰🇭柬埔寨_R_2366
   - 🇰🇭柬埔寨_R_2454
-  - 🇰🇿哈萨克斯坦_R_2251
   - 🇰🇿哈萨克斯坦_R_2468
-  - 🇲🇲缅甸_R_2248
   - 🇲🇲缅甸_R_2462
   - 🇲🇽墨西哥_R_2181
-  - 🇲🇽墨西哥_R_2378
-  - 🇲🇾马来西亚_R_2382
   - 🇲🇾马来西亚_R_2473
-  - 🇳🇱荷兰_R_2278
   - 🇳🇱荷兰_R_2430
-  - 🇳🇵尼泊尔_R_2243
   - 🇳🇵尼泊尔_R_2469
-  - 🇵🇭菲律宾_R_2286
   - 🇵🇭菲律宾_R_2432
-  - 🇵🇹葡萄牙_R_2381
   - 🇵🇹葡萄牙_R_2472
-  - 🇶🇦卡塔尔_R_2255
   - 🇶🇦卡塔尔_R_2476
-  - 🇷🇺俄罗斯_R_2389
   - 🇷🇺俄罗斯_R_2483
-  - 🇸🇦沙特_R_2257
   - 🇸🇦沙特_R_2477
-  - 🇸🇪瑞典_R_2344
   - 🇸🇪瑞典_R_2436
-  - 🇹🇭泰国_R_2254
-  - 🇹🇭泰国_R_2341
   - 🇹🇭泰国_R_2456
   - 🇹🇭泰国_R_2488
-  - 🇹🇷土耳其_R_2342
   - 🇹🇷土耳其_R_2435
   - 🇺🇦乌克兰_R_2167
-  - 🇺🇦乌克兰_R_2359
   - 🇻🇳越南_R_2185
   - 🇻🇳越南_R_2209
-  - 🇻🇳越南_R_2310
-  - 🇻🇳越南_R_2373
-  - 🇻🇳越南_R_2383
   - 🇻🇳越南_R_2474
-  - 🇿🇦南非_R_2369
   - 🇿🇦南非_R_2459
 - name: 🍎 苹果服务
   type: select
@@ -3064,15 +1369,6 @@ proxy-groups:
   - 🇭🇰香港_D_232
   - 🇭🇰香港_D_367
   - 🇭🇰香港_R_2178
-  - 🇭🇰香港_R_2262
-  - 🇭🇰香港_R_2266
-  - 🇭🇰香港_R_2302
-  - 🇭🇰香港_R_2347
-  - 🇭🇰香港_R_2354
-  - 🇭🇰香港_R_2365
-  - 🇭🇰香港_R_2375
-  - 🇭🇰香港_R_2376
-  - 🇭🇰香港_R_2379
   - 🇭🇰香港_R_2426
   - 🇭🇰香港_R_2427
   - 🇭🇰香港_R_2434
@@ -3081,186 +1377,82 @@ proxy-groups:
   - 🇭🇰香港_R_2453
   - 🇭🇰香港_R_2463
   - 🇭🇰香港_R_2464
-  - 🇭🇰香港_R_2585
-  - 🇭🇰香港_R_2586
-  - 🇭🇰香港_R_2587
-  - 🇭🇰香港_R_2588
-  - 🇭🇰香港_R_2589
-  - 🇭🇰香港_R_2590
-  - 🇭🇰香港_R_2591
-  - 🇭🇰香港_R_2592
   - 🇹🇼台湾省_D_237
   - 🇹🇼台湾省_D_245
   - 🇹🇼台湾省_D_46
-  - 🇹🇼台湾省_R_2157
   - 🇹🇼台湾省_R_2186
-  - 🇹🇼台湾省_R_2245
-  - 🇹🇼台湾省_R_2292
-  - 🇹🇼台湾省_R_2294
-  - 🇹🇼台湾省_R_2338
-  - 🇹🇼台湾省_R_2367
-  - 🇹🇼台湾省_R_2370
   - 🇹🇼台湾省_R_2455
   - 🇹🇼台湾省_R_2460
   - 🇹🇼台湾省_R_2486
-  - 🇹🇼台湾省_R_2517
   - 🇲🇴澳门_R_2221
-  - 🇲🇴澳门_R_2384
-  - 🇲🇴澳门_R_2385
-  - 🇲🇴澳门_R_2386
-  - 🇲🇴澳门_R_2387
-  - 🇲🇴澳门_R_2388
   - 🇲🇴澳门_R_2479
   - 🇲🇴澳门_R_2480
   - 🇲🇴澳门_R_2481
   - 🇲🇴澳门_R_2482
   - 🇯🇵日本_D_366
-  - 🇯🇵日本_D_369
-  - 🇯🇵日本_R_2160
   - 🇯🇵日本_R_2180
   - 🇯🇵日本_R_2232
-  - 🇯🇵日本_R_2332
-  - 🇯🇵日本_R_2345
-  - 🇯🇵日本_R_2371
-  - 🇯🇵日本_R_2372
-  - 🇯🇵日本_R_2391
   - 🇯🇵日本_R_2437
   - 🇯🇵日本_R_2461
-  - 🇯🇵日本_R_2501
-  - 🇯🇵日本_R_2516
   - 🇯🇵日本_R_2581
-  - 🇯🇵日本_R_2582
-  - 🇯🇵日本_R_2583
   - 🇸🇬新加坡_R_2176
-  - 🇸🇬新加坡_R_2252
-  - 🇸🇬新加坡_R_2282
-  - 🇸🇬新加坡_R_2298
   - 🇸🇬新加坡_R_2431
   - 🇸🇬新加坡_R_2465
-  - 🇸🇬新加坡_R_2593
-  - 🇸🇬新加坡_R_2594
-  - 🇸🇬新加坡_R_2595
-  - 🇺🇸美国_D_365
-  - 🇺🇸美国_R_2156
   - 🇺🇸美国_R_2177
-  - 🇺🇸美国_R_2231
-  - 🇺🇸美国_R_2240
-  - 🇺🇸美国_R_2270
-  - 🇺🇸美国_R_2339
-  - 🇺🇸美国_R_2340
-  - 🇺🇸美国_R_2350
-  - 🇺🇸美国_R_2355
-  - 🇺🇸美国_R_2377
-  - 🇺🇸美国_R_2390
   - 🇺🇸美国_R_2428
   - 🇺🇸美国_R_2447
   - 🇺🇸美国_R_2466
   - 🇺🇸美国_R_2478
   - 🇺🇸美国_R_2485
-  - 🇺🇸美国_R_2492
-  - 🇺🇸美国_R_2512
-  - 🇺🇸美国_R_2572
   - 🇺🇸美国_R_2573
-  - 🇺🇸美国_R_2574
-  - 🇺🇸美国_R_2576
   - 🇺🇸美国_R_2577
-  - 🇺🇸美国_R_2578
-  - 🇰🇷韩国_R_2256
-  - 🇰🇷韩国_R_2349
   - 🇰🇷韩国_R_2442
   - 🇰🇷韩国_R_2475
   - 🇨🇦加拿大_R_2175
-  - 🇨🇦加拿大_R_2343
-  - 🇨🇦加拿大_R_2351
   - 🇨🇦加拿大_R_2443
   - 🇬🇧英国_R_2208
-  - 🇬🇧英国_R_2250
-  - 🇬🇧英国_R_2374
   - 🇬🇧英国_R_2467
-  - 🇦🇺澳大利亚_R_2290
-  - 🇦🇺澳大利亚_R_2380
   - 🇦🇺澳大利亚_R_2433
   - 🇦🇺澳大利亚_R_2471
-  - 🇩🇪德国_D_364
   - 🇩🇪德国_R_2173
-  - 🇩🇪德国_R_2306
-  - 🇦🇪迪拜_R_2364
   - 🇦🇪迪拜_R_2451
-  - 🇦🇷阿根廷_R_2246
   - 🇦🇷阿根廷_R_2444
   - 🇦🇿阿塞拜疆_R_2172
-  - 🇦🇿阿塞拜疆_R_2352
   - 🇧🇬保加利亚_R_2169
-  - 🇧🇬保加利亚_R_2357
-  - 🇧🇷巴西_R_2249
   - 🇧🇷巴西_R_2458
-  - 🇨🇭瑞士_R_2368
   - 🇨🇭瑞士_R_2457
-  - 🇪🇪爱沙尼亚_R_2353
   - 🇪🇪爱沙尼亚_R_2445
-  - 🇪🇬埃及_R_2392
   - 🇪🇬埃及_R_2487
   - 🇪🇸西班牙_R_2168
-  - 🇪🇸西班牙_R_2358
-  - 🇫🇷法国_R_2274
   - 🇫🇷法国_R_2429
-  - 🇭🇺匈牙利_R_2363
   - 🇭🇺匈牙利_R_2450
-  - 🇮🇩印度尼西亚_R_2361
   - 🇮🇩印度尼西亚_R_2448
-  - 🇮🇪爱尔兰_R_2346
   - 🇮🇪爱尔兰_R_2438
   - 🇮🇱以色列_R_2166
-  - 🇮🇱以色列_R_2360
-  - 🇮🇳印度_R_2253
   - 🇮🇳印度_R_2440
-  - 🇮🇶伊拉克_R_2244
   - 🇮🇶伊拉克_R_2470
   - 🇮🇸冰岛_R_2170
-  - 🇮🇸冰岛_R_2356
-  - 🇮🇹意大利_R_2362
   - 🇮🇹意大利_R_2449
-  - 🇰🇭柬埔寨_R_2366
   - 🇰🇭柬埔寨_R_2454
-  - 🇰🇿哈萨克斯坦_R_2251
   - 🇰🇿哈萨克斯坦_R_2468
-  - 🇲🇲缅甸_R_2248
   - 🇲🇲缅甸_R_2462
   - 🇲🇽墨西哥_R_2181
-  - 🇲🇽墨西哥_R_2378
-  - 🇲🇾马来西亚_R_2382
   - 🇲🇾马来西亚_R_2473
-  - 🇳🇱荷兰_R_2278
   - 🇳🇱荷兰_R_2430
-  - 🇳🇵尼泊尔_R_2243
   - 🇳🇵尼泊尔_R_2469
-  - 🇵🇭菲律宾_R_2286
   - 🇵🇭菲律宾_R_2432
-  - 🇵🇹葡萄牙_R_2381
   - 🇵🇹葡萄牙_R_2472
-  - 🇶🇦卡塔尔_R_2255
   - 🇶🇦卡塔尔_R_2476
-  - 🇷🇺俄罗斯_R_2389
   - 🇷🇺俄罗斯_R_2483
-  - 🇸🇦沙特_R_2257
   - 🇸🇦沙特_R_2477
-  - 🇸🇪瑞典_R_2344
   - 🇸🇪瑞典_R_2436
-  - 🇹🇭泰国_R_2254
-  - 🇹🇭泰国_R_2341
   - 🇹🇭泰国_R_2456
   - 🇹🇭泰国_R_2488
-  - 🇹🇷土耳其_R_2342
   - 🇹🇷土耳其_R_2435
   - 🇺🇦乌克兰_R_2167
-  - 🇺🇦乌克兰_R_2359
   - 🇻🇳越南_R_2185
   - 🇻🇳越南_R_2209
-  - 🇻🇳越南_R_2310
-  - 🇻🇳越南_R_2373
-  - 🇻🇳越南_R_2383
   - 🇻🇳越南_R_2474
-  - 🇿🇦南非_R_2369
   - 🇿🇦南非_R_2459
 - name: 📣 谷歌服务
   type: select
@@ -3270,15 +1462,6 @@ proxy-groups:
   - 🇭🇰香港_D_232
   - 🇭🇰香港_D_367
   - 🇭🇰香港_R_2178
-  - 🇭🇰香港_R_2262
-  - 🇭🇰香港_R_2266
-  - 🇭🇰香港_R_2302
-  - 🇭🇰香港_R_2347
-  - 🇭🇰香港_R_2354
-  - 🇭🇰香港_R_2365
-  - 🇭🇰香港_R_2375
-  - 🇭🇰香港_R_2376
-  - 🇭🇰香港_R_2379
   - 🇭🇰香港_R_2426
   - 🇭🇰香港_R_2427
   - 🇭🇰香港_R_2434
@@ -3287,186 +1470,82 @@ proxy-groups:
   - 🇭🇰香港_R_2453
   - 🇭🇰香港_R_2463
   - 🇭🇰香港_R_2464
-  - 🇭🇰香港_R_2585
-  - 🇭🇰香港_R_2586
-  - 🇭🇰香港_R_2587
-  - 🇭🇰香港_R_2588
-  - 🇭🇰香港_R_2589
-  - 🇭🇰香港_R_2590
-  - 🇭🇰香港_R_2591
-  - 🇭🇰香港_R_2592
   - 🇹🇼台湾省_D_237
   - 🇹🇼台湾省_D_245
   - 🇹🇼台湾省_D_46
-  - 🇹🇼台湾省_R_2157
   - 🇹🇼台湾省_R_2186
-  - 🇹🇼台湾省_R_2245
-  - 🇹🇼台湾省_R_2292
-  - 🇹🇼台湾省_R_2294
-  - 🇹🇼台湾省_R_2338
-  - 🇹🇼台湾省_R_2367
-  - 🇹🇼台湾省_R_2370
   - 🇹🇼台湾省_R_2455
   - 🇹🇼台湾省_R_2460
   - 🇹🇼台湾省_R_2486
-  - 🇹🇼台湾省_R_2517
   - 🇲🇴澳门_R_2221
-  - 🇲🇴澳门_R_2384
-  - 🇲🇴澳门_R_2385
-  - 🇲🇴澳门_R_2386
-  - 🇲🇴澳门_R_2387
-  - 🇲🇴澳门_R_2388
   - 🇲🇴澳门_R_2479
   - 🇲🇴澳门_R_2480
   - 🇲🇴澳门_R_2481
   - 🇲🇴澳门_R_2482
   - 🇯🇵日本_D_366
-  - 🇯🇵日本_D_369
-  - 🇯🇵日本_R_2160
   - 🇯🇵日本_R_2180
   - 🇯🇵日本_R_2232
-  - 🇯🇵日本_R_2332
-  - 🇯🇵日本_R_2345
-  - 🇯🇵日本_R_2371
-  - 🇯🇵日本_R_2372
-  - 🇯🇵日本_R_2391
   - 🇯🇵日本_R_2437
   - 🇯🇵日本_R_2461
-  - 🇯🇵日本_R_2501
-  - 🇯🇵日本_R_2516
   - 🇯🇵日本_R_2581
-  - 🇯🇵日本_R_2582
-  - 🇯🇵日本_R_2583
   - 🇸🇬新加坡_R_2176
-  - 🇸🇬新加坡_R_2252
-  - 🇸🇬新加坡_R_2282
-  - 🇸🇬新加坡_R_2298
   - 🇸🇬新加坡_R_2431
   - 🇸🇬新加坡_R_2465
-  - 🇸🇬新加坡_R_2593
-  - 🇸🇬新加坡_R_2594
-  - 🇸🇬新加坡_R_2595
-  - 🇺🇸美国_D_365
-  - 🇺🇸美国_R_2156
   - 🇺🇸美国_R_2177
-  - 🇺🇸美国_R_2231
-  - 🇺🇸美国_R_2240
-  - 🇺🇸美国_R_2270
-  - 🇺🇸美国_R_2339
-  - 🇺🇸美国_R_2340
-  - 🇺🇸美国_R_2350
-  - 🇺🇸美国_R_2355
-  - 🇺🇸美国_R_2377
-  - 🇺🇸美国_R_2390
   - 🇺🇸美国_R_2428
   - 🇺🇸美国_R_2447
   - 🇺🇸美国_R_2466
   - 🇺🇸美国_R_2478
   - 🇺🇸美国_R_2485
-  - 🇺🇸美国_R_2492
-  - 🇺🇸美国_R_2512
-  - 🇺🇸美国_R_2572
   - 🇺🇸美国_R_2573
-  - 🇺🇸美国_R_2574
-  - 🇺🇸美国_R_2576
   - 🇺🇸美国_R_2577
-  - 🇺🇸美国_R_2578
-  - 🇰🇷韩国_R_2256
-  - 🇰🇷韩国_R_2349
   - 🇰🇷韩国_R_2442
   - 🇰🇷韩国_R_2475
   - 🇨🇦加拿大_R_2175
-  - 🇨🇦加拿大_R_2343
-  - 🇨🇦加拿大_R_2351
   - 🇨🇦加拿大_R_2443
   - 🇬🇧英国_R_2208
-  - 🇬🇧英国_R_2250
-  - 🇬🇧英国_R_2374
   - 🇬🇧英国_R_2467
-  - 🇦🇺澳大利亚_R_2290
-  - 🇦🇺澳大利亚_R_2380
   - 🇦🇺澳大利亚_R_2433
   - 🇦🇺澳大利亚_R_2471
-  - 🇩🇪德国_D_364
   - 🇩🇪德国_R_2173
-  - 🇩🇪德国_R_2306
-  - 🇦🇪迪拜_R_2364
   - 🇦🇪迪拜_R_2451
-  - 🇦🇷阿根廷_R_2246
   - 🇦🇷阿根廷_R_2444
   - 🇦🇿阿塞拜疆_R_2172
-  - 🇦🇿阿塞拜疆_R_2352
   - 🇧🇬保加利亚_R_2169
-  - 🇧🇬保加利亚_R_2357
-  - 🇧🇷巴西_R_2249
   - 🇧🇷巴西_R_2458
-  - 🇨🇭瑞士_R_2368
   - 🇨🇭瑞士_R_2457
-  - 🇪🇪爱沙尼亚_R_2353
   - 🇪🇪爱沙尼亚_R_2445
-  - 🇪🇬埃及_R_2392
   - 🇪🇬埃及_R_2487
   - 🇪🇸西班牙_R_2168
-  - 🇪🇸西班牙_R_2358
-  - 🇫🇷法国_R_2274
   - 🇫🇷法国_R_2429
-  - 🇭🇺匈牙利_R_2363
   - 🇭🇺匈牙利_R_2450
-  - 🇮🇩印度尼西亚_R_2361
   - 🇮🇩印度尼西亚_R_2448
-  - 🇮🇪爱尔兰_R_2346
   - 🇮🇪爱尔兰_R_2438
   - 🇮🇱以色列_R_2166
-  - 🇮🇱以色列_R_2360
-  - 🇮🇳印度_R_2253
   - 🇮🇳印度_R_2440
-  - 🇮🇶伊拉克_R_2244
   - 🇮🇶伊拉克_R_2470
   - 🇮🇸冰岛_R_2170
-  - 🇮🇸冰岛_R_2356
-  - 🇮🇹意大利_R_2362
   - 🇮🇹意大利_R_2449
-  - 🇰🇭柬埔寨_R_2366
   - 🇰🇭柬埔寨_R_2454
-  - 🇰🇿哈萨克斯坦_R_2251
   - 🇰🇿哈萨克斯坦_R_2468
-  - 🇲🇲缅甸_R_2248
   - 🇲🇲缅甸_R_2462
   - 🇲🇽墨西哥_R_2181
-  - 🇲🇽墨西哥_R_2378
-  - 🇲🇾马来西亚_R_2382
   - 🇲🇾马来西亚_R_2473
-  - 🇳🇱荷兰_R_2278
   - 🇳🇱荷兰_R_2430
-  - 🇳🇵尼泊尔_R_2243
   - 🇳🇵尼泊尔_R_2469
-  - 🇵🇭菲律宾_R_2286
   - 🇵🇭菲律宾_R_2432
-  - 🇵🇹葡萄牙_R_2381
   - 🇵🇹葡萄牙_R_2472
-  - 🇶🇦卡塔尔_R_2255
   - 🇶🇦卡塔尔_R_2476
-  - 🇷🇺俄罗斯_R_2389
   - 🇷🇺俄罗斯_R_2483
-  - 🇸🇦沙特_R_2257
   - 🇸🇦沙特_R_2477
-  - 🇸🇪瑞典_R_2344
   - 🇸🇪瑞典_R_2436
-  - 🇹🇭泰国_R_2254
-  - 🇹🇭泰国_R_2341
   - 🇹🇭泰国_R_2456
   - 🇹🇭泰国_R_2488
-  - 🇹🇷土耳其_R_2342
   - 🇹🇷土耳其_R_2435
   - 🇺🇦乌克兰_R_2167
-  - 🇺🇦乌克兰_R_2359
   - 🇻🇳越南_R_2185
   - 🇻🇳越南_R_2209
-  - 🇻🇳越南_R_2310
-  - 🇻🇳越南_R_2373
-  - 🇻🇳越南_R_2383
   - 🇻🇳越南_R_2474
-  - 🇿🇦南非_R_2369
   - 🇿🇦南非_R_2459
 - name: 📲 电报消息
   type: select
@@ -3476,15 +1555,6 @@ proxy-groups:
   - 🇭🇰香港_D_232
   - 🇭🇰香港_D_367
   - 🇭🇰香港_R_2178
-  - 🇭🇰香港_R_2262
-  - 🇭🇰香港_R_2266
-  - 🇭🇰香港_R_2302
-  - 🇭🇰香港_R_2347
-  - 🇭🇰香港_R_2354
-  - 🇭🇰香港_R_2365
-  - 🇭🇰香港_R_2375
-  - 🇭🇰香港_R_2376
-  - 🇭🇰香港_R_2379
   - 🇭🇰香港_R_2426
   - 🇭🇰香港_R_2427
   - 🇭🇰香港_R_2434
@@ -3493,186 +1563,82 @@ proxy-groups:
   - 🇭🇰香港_R_2453
   - 🇭🇰香港_R_2463
   - 🇭🇰香港_R_2464
-  - 🇭🇰香港_R_2585
-  - 🇭🇰香港_R_2586
-  - 🇭🇰香港_R_2587
-  - 🇭🇰香港_R_2588
-  - 🇭🇰香港_R_2589
-  - 🇭🇰香港_R_2590
-  - 🇭🇰香港_R_2591
-  - 🇭🇰香港_R_2592
   - 🇹🇼台湾省_D_237
   - 🇹🇼台湾省_D_245
   - 🇹🇼台湾省_D_46
-  - 🇹🇼台湾省_R_2157
   - 🇹🇼台湾省_R_2186
-  - 🇹🇼台湾省_R_2245
-  - 🇹🇼台湾省_R_2292
-  - 🇹🇼台湾省_R_2294
-  - 🇹🇼台湾省_R_2338
-  - 🇹🇼台湾省_R_2367
-  - 🇹🇼台湾省_R_2370
   - 🇹🇼台湾省_R_2455
   - 🇹🇼台湾省_R_2460
   - 🇹🇼台湾省_R_2486
-  - 🇹🇼台湾省_R_2517
   - 🇲🇴澳门_R_2221
-  - 🇲🇴澳门_R_2384
-  - 🇲🇴澳门_R_2385
-  - 🇲🇴澳门_R_2386
-  - 🇲🇴澳门_R_2387
-  - 🇲🇴澳门_R_2388
   - 🇲🇴澳门_R_2479
   - 🇲🇴澳门_R_2480
   - 🇲🇴澳门_R_2481
   - 🇲🇴澳门_R_2482
   - 🇯🇵日本_D_366
-  - 🇯🇵日本_D_369
-  - 🇯🇵日本_R_2160
   - 🇯🇵日本_R_2180
   - 🇯🇵日本_R_2232
-  - 🇯🇵日本_R_2332
-  - 🇯🇵日本_R_2345
-  - 🇯🇵日本_R_2371
-  - 🇯🇵日本_R_2372
-  - 🇯🇵日本_R_2391
   - 🇯🇵日本_R_2437
   - 🇯🇵日本_R_2461
-  - 🇯🇵日本_R_2501
-  - 🇯🇵日本_R_2516
   - 🇯🇵日本_R_2581
-  - 🇯🇵日本_R_2582
-  - 🇯🇵日本_R_2583
   - 🇸🇬新加坡_R_2176
-  - 🇸🇬新加坡_R_2252
-  - 🇸🇬新加坡_R_2282
-  - 🇸🇬新加坡_R_2298
   - 🇸🇬新加坡_R_2431
   - 🇸🇬新加坡_R_2465
-  - 🇸🇬新加坡_R_2593
-  - 🇸🇬新加坡_R_2594
-  - 🇸🇬新加坡_R_2595
-  - 🇺🇸美国_D_365
-  - 🇺🇸美国_R_2156
   - 🇺🇸美国_R_2177
-  - 🇺🇸美国_R_2231
-  - 🇺🇸美国_R_2240
-  - 🇺🇸美国_R_2270
-  - 🇺🇸美国_R_2339
-  - 🇺🇸美国_R_2340
-  - 🇺🇸美国_R_2350
-  - 🇺🇸美国_R_2355
-  - 🇺🇸美国_R_2377
-  - 🇺🇸美国_R_2390
   - 🇺🇸美国_R_2428
   - 🇺🇸美国_R_2447
   - 🇺🇸美国_R_2466
   - 🇺🇸美国_R_2478
   - 🇺🇸美国_R_2485
-  - 🇺🇸美国_R_2492
-  - 🇺🇸美国_R_2512
-  - 🇺🇸美国_R_2572
   - 🇺🇸美国_R_2573
-  - 🇺🇸美国_R_2574
-  - 🇺🇸美国_R_2576
   - 🇺🇸美国_R_2577
-  - 🇺🇸美国_R_2578
-  - 🇰🇷韩国_R_2256
-  - 🇰🇷韩国_R_2349
   - 🇰🇷韩国_R_2442
   - 🇰🇷韩国_R_2475
   - 🇨🇦加拿大_R_2175
-  - 🇨🇦加拿大_R_2343
-  - 🇨🇦加拿大_R_2351
   - 🇨🇦加拿大_R_2443
   - 🇬🇧英国_R_2208
-  - 🇬🇧英国_R_2250
-  - 🇬🇧英国_R_2374
   - 🇬🇧英国_R_2467
-  - 🇦🇺澳大利亚_R_2290
-  - 🇦🇺澳大利亚_R_2380
   - 🇦🇺澳大利亚_R_2433
   - 🇦🇺澳大利亚_R_2471
-  - 🇩🇪德国_D_364
   - 🇩🇪德国_R_2173
-  - 🇩🇪德国_R_2306
-  - 🇦🇪迪拜_R_2364
   - 🇦🇪迪拜_R_2451
-  - 🇦🇷阿根廷_R_2246
   - 🇦🇷阿根廷_R_2444
   - 🇦🇿阿塞拜疆_R_2172
-  - 🇦🇿阿塞拜疆_R_2352
   - 🇧🇬保加利亚_R_2169
-  - 🇧🇬保加利亚_R_2357
-  - 🇧🇷巴西_R_2249
   - 🇧🇷巴西_R_2458
-  - 🇨🇭瑞士_R_2368
   - 🇨🇭瑞士_R_2457
-  - 🇪🇪爱沙尼亚_R_2353
   - 🇪🇪爱沙尼亚_R_2445
-  - 🇪🇬埃及_R_2392
   - 🇪🇬埃及_R_2487
   - 🇪🇸西班牙_R_2168
-  - 🇪🇸西班牙_R_2358
-  - 🇫🇷法国_R_2274
   - 🇫🇷法国_R_2429
-  - 🇭🇺匈牙利_R_2363
   - 🇭🇺匈牙利_R_2450
-  - 🇮🇩印度尼西亚_R_2361
   - 🇮🇩印度尼西亚_R_2448
-  - 🇮🇪爱尔兰_R_2346
   - 🇮🇪爱尔兰_R_2438
   - 🇮🇱以色列_R_2166
-  - 🇮🇱以色列_R_2360
-  - 🇮🇳印度_R_2253
   - 🇮🇳印度_R_2440
-  - 🇮🇶伊拉克_R_2244
   - 🇮🇶伊拉克_R_2470
   - 🇮🇸冰岛_R_2170
-  - 🇮🇸冰岛_R_2356
-  - 🇮🇹意大利_R_2362
   - 🇮🇹意大利_R_2449
-  - 🇰🇭柬埔寨_R_2366
   - 🇰🇭柬埔寨_R_2454
-  - 🇰🇿哈萨克斯坦_R_2251
   - 🇰🇿哈萨克斯坦_R_2468
-  - 🇲🇲缅甸_R_2248
   - 🇲🇲缅甸_R_2462
   - 🇲🇽墨西哥_R_2181
-  - 🇲🇽墨西哥_R_2378
-  - 🇲🇾马来西亚_R_2382
   - 🇲🇾马来西亚_R_2473
-  - 🇳🇱荷兰_R_2278
   - 🇳🇱荷兰_R_2430
-  - 🇳🇵尼泊尔_R_2243
   - 🇳🇵尼泊尔_R_2469
-  - 🇵🇭菲律宾_R_2286
   - 🇵🇭菲律宾_R_2432
-  - 🇵🇹葡萄牙_R_2381
   - 🇵🇹葡萄牙_R_2472
-  - 🇶🇦卡塔尔_R_2255
   - 🇶🇦卡塔尔_R_2476
-  - 🇷🇺俄罗斯_R_2389
   - 🇷🇺俄罗斯_R_2483
-  - 🇸🇦沙特_R_2257
   - 🇸🇦沙特_R_2477
-  - 🇸🇪瑞典_R_2344
   - 🇸🇪瑞典_R_2436
-  - 🇹🇭泰国_R_2254
-  - 🇹🇭泰国_R_2341
   - 🇹🇭泰国_R_2456
   - 🇹🇭泰国_R_2488
-  - 🇹🇷土耳其_R_2342
   - 🇹🇷土耳其_R_2435
   - 🇺🇦乌克兰_R_2167
-  - 🇺🇦乌克兰_R_2359
   - 🇻🇳越南_R_2185
   - 🇻🇳越南_R_2209
-  - 🇻🇳越南_R_2310
-  - 🇻🇳越南_R_2373
-  - 🇻🇳越南_R_2383
   - 🇻🇳越南_R_2474
-  - 🇿🇦南非_R_2369
   - 🇿🇦南非_R_2459
 - name: 🎬 流媒体验
   type: select
@@ -3682,15 +1648,6 @@ proxy-groups:
   - 🇭🇰香港_D_232
   - 🇭🇰香港_D_367
   - 🇭🇰香港_R_2178
-  - 🇭🇰香港_R_2262
-  - 🇭🇰香港_R_2266
-  - 🇭🇰香港_R_2302
-  - 🇭🇰香港_R_2347
-  - 🇭🇰香港_R_2354
-  - 🇭🇰香港_R_2365
-  - 🇭🇰香港_R_2375
-  - 🇭🇰香港_R_2376
-  - 🇭🇰香港_R_2379
   - 🇭🇰香港_R_2426
   - 🇭🇰香港_R_2427
   - 🇭🇰香港_R_2434
@@ -3699,186 +1656,82 @@ proxy-groups:
   - 🇭🇰香港_R_2453
   - 🇭🇰香港_R_2463
   - 🇭🇰香港_R_2464
-  - 🇭🇰香港_R_2585
-  - 🇭🇰香港_R_2586
-  - 🇭🇰香港_R_2587
-  - 🇭🇰香港_R_2588
-  - 🇭🇰香港_R_2589
-  - 🇭🇰香港_R_2590
-  - 🇭🇰香港_R_2591
-  - 🇭🇰香港_R_2592
   - 🇹🇼台湾省_D_237
   - 🇹🇼台湾省_D_245
   - 🇹🇼台湾省_D_46
-  - 🇹🇼台湾省_R_2157
   - 🇹🇼台湾省_R_2186
-  - 🇹🇼台湾省_R_2245
-  - 🇹🇼台湾省_R_2292
-  - 🇹🇼台湾省_R_2294
-  - 🇹🇼台湾省_R_2338
-  - 🇹🇼台湾省_R_2367
-  - 🇹🇼台湾省_R_2370
   - 🇹🇼台湾省_R_2455
   - 🇹🇼台湾省_R_2460
   - 🇹🇼台湾省_R_2486
-  - 🇹🇼台湾省_R_2517
   - 🇲🇴澳门_R_2221
-  - 🇲🇴澳门_R_2384
-  - 🇲🇴澳门_R_2385
-  - 🇲🇴澳门_R_2386
-  - 🇲🇴澳门_R_2387
-  - 🇲🇴澳门_R_2388
   - 🇲🇴澳门_R_2479
   - 🇲🇴澳门_R_2480
   - 🇲🇴澳门_R_2481
   - 🇲🇴澳门_R_2482
   - 🇯🇵日本_D_366
-  - 🇯🇵日本_D_369
-  - 🇯🇵日本_R_2160
   - 🇯🇵日本_R_2180
   - 🇯🇵日本_R_2232
-  - 🇯🇵日本_R_2332
-  - 🇯🇵日本_R_2345
-  - 🇯🇵日本_R_2371
-  - 🇯🇵日本_R_2372
-  - 🇯🇵日本_R_2391
   - 🇯🇵日本_R_2437
   - 🇯🇵日本_R_2461
-  - 🇯🇵日本_R_2501
-  - 🇯🇵日本_R_2516
   - 🇯🇵日本_R_2581
-  - 🇯🇵日本_R_2582
-  - 🇯🇵日本_R_2583
   - 🇸🇬新加坡_R_2176
-  - 🇸🇬新加坡_R_2252
-  - 🇸🇬新加坡_R_2282
-  - 🇸🇬新加坡_R_2298
   - 🇸🇬新加坡_R_2431
   - 🇸🇬新加坡_R_2465
-  - 🇸🇬新加坡_R_2593
-  - 🇸🇬新加坡_R_2594
-  - 🇸🇬新加坡_R_2595
-  - 🇺🇸美国_D_365
-  - 🇺🇸美国_R_2156
   - 🇺🇸美国_R_2177
-  - 🇺🇸美国_R_2231
-  - 🇺🇸美国_R_2240
-  - 🇺🇸美国_R_2270
-  - 🇺🇸美国_R_2339
-  - 🇺🇸美国_R_2340
-  - 🇺🇸美国_R_2350
-  - 🇺🇸美国_R_2355
-  - 🇺🇸美国_R_2377
-  - 🇺🇸美国_R_2390
   - 🇺🇸美国_R_2428
   - 🇺🇸美国_R_2447
   - 🇺🇸美国_R_2466
   - 🇺🇸美国_R_2478
   - 🇺🇸美国_R_2485
-  - 🇺🇸美国_R_2492
-  - 🇺🇸美国_R_2512
-  - 🇺🇸美国_R_2572
   - 🇺🇸美国_R_2573
-  - 🇺🇸美国_R_2574
-  - 🇺🇸美国_R_2576
   - 🇺🇸美国_R_2577
-  - 🇺🇸美国_R_2578
-  - 🇰🇷韩国_R_2256
-  - 🇰🇷韩国_R_2349
   - 🇰🇷韩国_R_2442
   - 🇰🇷韩国_R_2475
   - 🇨🇦加拿大_R_2175
-  - 🇨🇦加拿大_R_2343
-  - 🇨🇦加拿大_R_2351
   - 🇨🇦加拿大_R_2443
   - 🇬🇧英国_R_2208
-  - 🇬🇧英国_R_2250
-  - 🇬🇧英国_R_2374
   - 🇬🇧英国_R_2467
-  - 🇦🇺澳大利亚_R_2290
-  - 🇦🇺澳大利亚_R_2380
   - 🇦🇺澳大利亚_R_2433
   - 🇦🇺澳大利亚_R_2471
-  - 🇩🇪德国_D_364
   - 🇩🇪德国_R_2173
-  - 🇩🇪德国_R_2306
-  - 🇦🇪迪拜_R_2364
   - 🇦🇪迪拜_R_2451
-  - 🇦🇷阿根廷_R_2246
   - 🇦🇷阿根廷_R_2444
   - 🇦🇿阿塞拜疆_R_2172
-  - 🇦🇿阿塞拜疆_R_2352
   - 🇧🇬保加利亚_R_2169
-  - 🇧🇬保加利亚_R_2357
-  - 🇧🇷巴西_R_2249
   - 🇧🇷巴西_R_2458
-  - 🇨🇭瑞士_R_2368
   - 🇨🇭瑞士_R_2457
-  - 🇪🇪爱沙尼亚_R_2353
   - 🇪🇪爱沙尼亚_R_2445
-  - 🇪🇬埃及_R_2392
   - 🇪🇬埃及_R_2487
   - 🇪🇸西班牙_R_2168
-  - 🇪🇸西班牙_R_2358
-  - 🇫🇷法国_R_2274
   - 🇫🇷法国_R_2429
-  - 🇭🇺匈牙利_R_2363
   - 🇭🇺匈牙利_R_2450
-  - 🇮🇩印度尼西亚_R_2361
   - 🇮🇩印度尼西亚_R_2448
-  - 🇮🇪爱尔兰_R_2346
   - 🇮🇪爱尔兰_R_2438
   - 🇮🇱以色列_R_2166
-  - 🇮🇱以色列_R_2360
-  - 🇮🇳印度_R_2253
   - 🇮🇳印度_R_2440
-  - 🇮🇶伊拉克_R_2244
   - 🇮🇶伊拉克_R_2470
   - 🇮🇸冰岛_R_2170
-  - 🇮🇸冰岛_R_2356
-  - 🇮🇹意大利_R_2362
   - 🇮🇹意大利_R_2449
-  - 🇰🇭柬埔寨_R_2366
   - 🇰🇭柬埔寨_R_2454
-  - 🇰🇿哈萨克斯坦_R_2251
   - 🇰🇿哈萨克斯坦_R_2468
-  - 🇲🇲缅甸_R_2248
   - 🇲🇲缅甸_R_2462
   - 🇲🇽墨西哥_R_2181
-  - 🇲🇽墨西哥_R_2378
-  - 🇲🇾马来西亚_R_2382
   - 🇲🇾马来西亚_R_2473
-  - 🇳🇱荷兰_R_2278
   - 🇳🇱荷兰_R_2430
-  - 🇳🇵尼泊尔_R_2243
   - 🇳🇵尼泊尔_R_2469
-  - 🇵🇭菲律宾_R_2286
   - 🇵🇭菲律宾_R_2432
-  - 🇵🇹葡萄牙_R_2381
   - 🇵🇹葡萄牙_R_2472
-  - 🇶🇦卡塔尔_R_2255
   - 🇶🇦卡塔尔_R_2476
-  - 🇷🇺俄罗斯_R_2389
   - 🇷🇺俄罗斯_R_2483
-  - 🇸🇦沙特_R_2257
   - 🇸🇦沙特_R_2477
-  - 🇸🇪瑞典_R_2344
   - 🇸🇪瑞典_R_2436
-  - 🇹🇭泰国_R_2254
-  - 🇹🇭泰国_R_2341
   - 🇹🇭泰国_R_2456
   - 🇹🇭泰国_R_2488
-  - 🇹🇷土耳其_R_2342
   - 🇹🇷土耳其_R_2435
   - 🇺🇦乌克兰_R_2167
-  - 🇺🇦乌克兰_R_2359
   - 🇻🇳越南_R_2185
   - 🇻🇳越南_R_2209
-  - 🇻🇳越南_R_2310
-  - 🇻🇳越南_R_2373
-  - 🇻🇳越南_R_2383
   - 🇻🇳越南_R_2474
-  - 🇿🇦南非_R_2369
   - 🇿🇦南非_R_2459
 - name: Ⓜ️ 微软服务
   type: select
@@ -3889,15 +1742,6 @@ proxy-groups:
   - 🇭🇰香港_D_232
   - 🇭🇰香港_D_367
   - 🇭🇰香港_R_2178
-  - 🇭🇰香港_R_2262
-  - 🇭🇰香港_R_2266
-  - 🇭🇰香港_R_2302
-  - 🇭🇰香港_R_2347
-  - 🇭🇰香港_R_2354
-  - 🇭🇰香港_R_2365
-  - 🇭🇰香港_R_2375
-  - 🇭🇰香港_R_2376
-  - 🇭🇰香港_R_2379
   - 🇭🇰香港_R_2426
   - 🇭🇰香港_R_2427
   - 🇭🇰香港_R_2434
@@ -3906,186 +1750,82 @@ proxy-groups:
   - 🇭🇰香港_R_2453
   - 🇭🇰香港_R_2463
   - 🇭🇰香港_R_2464
-  - 🇭🇰香港_R_2585
-  - 🇭🇰香港_R_2586
-  - 🇭🇰香港_R_2587
-  - 🇭🇰香港_R_2588
-  - 🇭🇰香港_R_2589
-  - 🇭🇰香港_R_2590
-  - 🇭🇰香港_R_2591
-  - 🇭🇰香港_R_2592
   - 🇹🇼台湾省_D_237
   - 🇹🇼台湾省_D_245
   - 🇹🇼台湾省_D_46
-  - 🇹🇼台湾省_R_2157
   - 🇹🇼台湾省_R_2186
-  - 🇹🇼台湾省_R_2245
-  - 🇹🇼台湾省_R_2292
-  - 🇹🇼台湾省_R_2294
-  - 🇹🇼台湾省_R_2338
-  - 🇹🇼台湾省_R_2367
-  - 🇹🇼台湾省_R_2370
   - 🇹🇼台湾省_R_2455
   - 🇹🇼台湾省_R_2460
   - 🇹🇼台湾省_R_2486
-  - 🇹🇼台湾省_R_2517
   - 🇲🇴澳门_R_2221
-  - 🇲🇴澳门_R_2384
-  - 🇲🇴澳门_R_2385
-  - 🇲🇴澳门_R_2386
-  - 🇲🇴澳门_R_2387
-  - 🇲🇴澳门_R_2388
   - 🇲🇴澳门_R_2479
   - 🇲🇴澳门_R_2480
   - 🇲🇴澳门_R_2481
   - 🇲🇴澳门_R_2482
   - 🇯🇵日本_D_366
-  - 🇯🇵日本_D_369
-  - 🇯🇵日本_R_2160
   - 🇯🇵日本_R_2180
   - 🇯🇵日本_R_2232
-  - 🇯🇵日本_R_2332
-  - 🇯🇵日本_R_2345
-  - 🇯🇵日本_R_2371
-  - 🇯🇵日本_R_2372
-  - 🇯🇵日本_R_2391
   - 🇯🇵日本_R_2437
   - 🇯🇵日本_R_2461
-  - 🇯🇵日本_R_2501
-  - 🇯🇵日本_R_2516
   - 🇯🇵日本_R_2581
-  - 🇯🇵日本_R_2582
-  - 🇯🇵日本_R_2583
   - 🇸🇬新加坡_R_2176
-  - 🇸🇬新加坡_R_2252
-  - 🇸🇬新加坡_R_2282
-  - 🇸🇬新加坡_R_2298
   - 🇸🇬新加坡_R_2431
   - 🇸🇬新加坡_R_2465
-  - 🇸🇬新加坡_R_2593
-  - 🇸🇬新加坡_R_2594
-  - 🇸🇬新加坡_R_2595
-  - 🇺🇸美国_D_365
-  - 🇺🇸美国_R_2156
   - 🇺🇸美国_R_2177
-  - 🇺🇸美国_R_2231
-  - 🇺🇸美国_R_2240
-  - 🇺🇸美国_R_2270
-  - 🇺🇸美国_R_2339
-  - 🇺🇸美国_R_2340
-  - 🇺🇸美国_R_2350
-  - 🇺🇸美国_R_2355
-  - 🇺🇸美国_R_2377
-  - 🇺🇸美国_R_2390
   - 🇺🇸美国_R_2428
   - 🇺🇸美国_R_2447
   - 🇺🇸美国_R_2466
   - 🇺🇸美国_R_2478
   - 🇺🇸美国_R_2485
-  - 🇺🇸美国_R_2492
-  - 🇺🇸美国_R_2512
-  - 🇺🇸美国_R_2572
   - 🇺🇸美国_R_2573
-  - 🇺🇸美国_R_2574
-  - 🇺🇸美国_R_2576
   - 🇺🇸美国_R_2577
-  - 🇺🇸美国_R_2578
-  - 🇰🇷韩国_R_2256
-  - 🇰🇷韩国_R_2349
   - 🇰🇷韩国_R_2442
   - 🇰🇷韩国_R_2475
   - 🇨🇦加拿大_R_2175
-  - 🇨🇦加拿大_R_2343
-  - 🇨🇦加拿大_R_2351
   - 🇨🇦加拿大_R_2443
   - 🇬🇧英国_R_2208
-  - 🇬🇧英国_R_2250
-  - 🇬🇧英国_R_2374
   - 🇬🇧英国_R_2467
-  - 🇦🇺澳大利亚_R_2290
-  - 🇦🇺澳大利亚_R_2380
   - 🇦🇺澳大利亚_R_2433
   - 🇦🇺澳大利亚_R_2471
-  - 🇩🇪德国_D_364
   - 🇩🇪德国_R_2173
-  - 🇩🇪德国_R_2306
-  - 🇦🇪迪拜_R_2364
   - 🇦🇪迪拜_R_2451
-  - 🇦🇷阿根廷_R_2246
   - 🇦🇷阿根廷_R_2444
   - 🇦🇿阿塞拜疆_R_2172
-  - 🇦🇿阿塞拜疆_R_2352
   - 🇧🇬保加利亚_R_2169
-  - 🇧🇬保加利亚_R_2357
-  - 🇧🇷巴西_R_2249
   - 🇧🇷巴西_R_2458
-  - 🇨🇭瑞士_R_2368
   - 🇨🇭瑞士_R_2457
-  - 🇪🇪爱沙尼亚_R_2353
   - 🇪🇪爱沙尼亚_R_2445
-  - 🇪🇬埃及_R_2392
   - 🇪🇬埃及_R_2487
   - 🇪🇸西班牙_R_2168
-  - 🇪🇸西班牙_R_2358
-  - 🇫🇷法国_R_2274
   - 🇫🇷法国_R_2429
-  - 🇭🇺匈牙利_R_2363
   - 🇭🇺匈牙利_R_2450
-  - 🇮🇩印度尼西亚_R_2361
   - 🇮🇩印度尼西亚_R_2448
-  - 🇮🇪爱尔兰_R_2346
   - 🇮🇪爱尔兰_R_2438
   - 🇮🇱以色列_R_2166
-  - 🇮🇱以色列_R_2360
-  - 🇮🇳印度_R_2253
   - 🇮🇳印度_R_2440
-  - 🇮🇶伊拉克_R_2244
   - 🇮🇶伊拉克_R_2470
   - 🇮🇸冰岛_R_2170
-  - 🇮🇸冰岛_R_2356
-  - 🇮🇹意大利_R_2362
   - 🇮🇹意大利_R_2449
-  - 🇰🇭柬埔寨_R_2366
   - 🇰🇭柬埔寨_R_2454
-  - 🇰🇿哈萨克斯坦_R_2251
   - 🇰🇿哈萨克斯坦_R_2468
-  - 🇲🇲缅甸_R_2248
   - 🇲🇲缅甸_R_2462
   - 🇲🇽墨西哥_R_2181
-  - 🇲🇽墨西哥_R_2378
-  - 🇲🇾马来西亚_R_2382
   - 🇲🇾马来西亚_R_2473
-  - 🇳🇱荷兰_R_2278
   - 🇳🇱荷兰_R_2430
-  - 🇳🇵尼泊尔_R_2243
   - 🇳🇵尼泊尔_R_2469
-  - 🇵🇭菲律宾_R_2286
   - 🇵🇭菲律宾_R_2432
-  - 🇵🇹葡萄牙_R_2381
   - 🇵🇹葡萄牙_R_2472
-  - 🇶🇦卡塔尔_R_2255
   - 🇶🇦卡塔尔_R_2476
-  - 🇷🇺俄罗斯_R_2389
   - 🇷🇺俄罗斯_R_2483
-  - 🇸🇦沙特_R_2257
   - 🇸🇦沙特_R_2477
-  - 🇸🇪瑞典_R_2344
   - 🇸🇪瑞典_R_2436
-  - 🇹🇭泰国_R_2254
-  - 🇹🇭泰国_R_2341
   - 🇹🇭泰国_R_2456
   - 🇹🇭泰国_R_2488
-  - 🇹🇷土耳其_R_2342
   - 🇹🇷土耳其_R_2435
   - 🇺🇦乌克兰_R_2167
-  - 🇺🇦乌克兰_R_2359
   - 🇻🇳越南_R_2185
   - 🇻🇳越南_R_2209
-  - 🇻🇳越南_R_2310
-  - 🇻🇳越南_R_2373
-  - 🇻🇳越南_R_2383
   - 🇻🇳越南_R_2474
-  - 🇿🇦南非_R_2369
   - 🇿🇦南非_R_2459
 rules:
 - DOMAIN-SUFFIX,telescopes.vip,DIRECT
