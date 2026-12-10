@@ -1,1 +1,2 @@
-vless://c2c3f730-a544-44dc-9a26-91582276f8d7@141.193.154.34:10001?type=tcp&security=reality&fp=chrome&pbk=hr8YZ-ZDmv1lJJfQDpAYOaLG8xC-EORKEulW068pUng&sid=d965e032d406&sni=cloudflare.com#US-750-kj1ulroa
+vless://0ba756a9-07f0-4e4f-9ecc-f96cd46b6279@141.193.154.34:10001?type=tcp&security=reality&fp=chrome&pbk=hr8YZ-ZDmv1lJJfQDpAYOaLG8xC-EORKEulW068pUng&sid=d965e032d406&sni=cloudflare.com#US-750-yhjj7mb1
+vless://8b70f37f-6dda-4bda-aef3-27b82f8119c1@82.139.235.73:443?type=tcp&security=reality&fp=chrome&pbk=ts9kMnKvKfNExSmXYAGajeSAJkHkuI_sRvbJEfxlSgM&sid=dc3b&sni=cloudflare.com#DE-751-2ecqg5s2
