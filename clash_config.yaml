@@ -8,43 +8,43 @@ proxies:
   server: cmcu.qixi.lol
   port: 28838
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: hk01.node.qixi.best
 - name: '|CMCU|-HK-02'
   server: cmcu.qixi.lol
   port: 22857
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: hk02.node.qixi.best
 - name: '|CMCU|-HK-03'
   server: cmcu.qixi.lol
   port: 22868
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: hk03.node.qixi.best
 - name: '|CMCU|-HK-05'
   server: cmcu.qixi.lol
   port: 22578
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: hk05.node.qixi.best
 - name: '|CMCU|-HK-06'
   server: cmcu.qixi.lol
   port: 22787
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: hk06.node.qixi.best
 - name: '|CMCU|-HK-07'
   server: cmcu.qixi.lol
   port: 22688
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: hk07.node.qixi.best
 - name: CT-HK-01
   server: hk01.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -58,7 +58,7 @@ proxies:
   server: hk02.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -72,7 +72,7 @@ proxies:
   server: hk03.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -86,7 +86,7 @@ proxies:
   server: hk05.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -100,7 +100,7 @@ proxies:
   server: hk06.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -114,7 +114,7 @@ proxies:
   server: hk07.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -128,49 +128,49 @@ proxies:
   server: 45.192.197.241
   port: 16606
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: jp01.node.qixi.best
 - name: '|CMCU|-JP-02'
   server: cmcu.qixi.lol
   port: 23808
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: jp02.node.qixi.best
 - name: '|CMCU|-JP-03'
   server: 45.192.197.243
   port: 16606
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: jp03.node.qixi.best
 - name: '|CMCU|-JP-04'
   server: 45.192.197.24
   port: 16606
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: jp04.node.qixi.best
 - name: '|CMCU|-JP-05'
   server: cmcu.qixi.lol
   port: 23120
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: jp05.node.qixi.best
 - name: '|CMCU|-JP-06'
   server: 216.23.120.16
   port: 16606
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: jp06.node.qixi.best
 - name: '|CMCU|-JP-07'
   server: 217.217.78.55
   port: 16606
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: jp07.node.qixi.best
 - name: CT-JP-01
   server: JP01.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -184,7 +184,7 @@ proxies:
   server: JP02.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -198,7 +198,7 @@ proxies:
   server: JP03.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -212,7 +212,7 @@ proxies:
   server: JP04.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -226,7 +226,7 @@ proxies:
   server: jp05.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -240,7 +240,7 @@ proxies:
   server: jp06.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -254,7 +254,7 @@ proxies:
   server: jp07.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -268,13 +268,13 @@ proxies:
   server: cmcu.qixi.lol
   port: 26882
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: tw01.node.qixi.best
 - name: CT-TW-01
   server: tw01.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -288,13 +288,13 @@ proxies:
   server: cmcu.qixi.lol
   port: 26883
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: us01.node.qixi.best
 - name: CT-US-01
   server: us01.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -308,13 +308,13 @@ proxies:
   server: cmcu.qixi.lol
   port: 26885
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: us02.node.qixi.best
 - name: CT-US-02
   server: us02.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -328,13 +328,13 @@ proxies:
   server: 193.168.200.241
   port: 16606
   type: hysteria2
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   sni: de01.node.qixi.best
 - name: '|CTCU|-DE-01'
   server: de01.node.qixi.best
   port: 443
   type: trojan
-  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
   network: ws
   udp: true
   tls: true
@@ -344,6 +344,26 @@ proxies:
     path: /download
     headers:
       Host: de01.node.qixi.best
+- name: '|CMCU|-KR-01'
+  server: cmcu.qixi.lol
+  port: 23663
+  type: hysteria2
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
+  sni: kr01.node.qixi.best
+- name: CT-KR-01
+  server: kr01.node.qixi.best
+  port: 443
+  type: trojan
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
+  network: ws
+  udp: true
+  tls: true
+  servername: kr01.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: kr01.node.qixi.best
 - name: 🇭🇰香港-Gemini-IEPL
   server: k48yi8.pty.asdfgh123.net
   port: 36602
@@ -515,6 +535,8 @@ proxy-groups:
   - CT-US-02
   - '|CU|-DE-01'
   - '|CTCU|-DE-01'
+  - '|CMCU|-KR-01'
+  - CT-KR-01
   - 🇭🇰香港-Gemini-IEPL
   - 🇭🇰香港2-IEPL
   - 🇹🇼台湾-IEPL
@@ -565,6 +587,8 @@ proxy-groups:
   - CT-US-02
   - '|CU|-DE-01'
   - '|CTCU|-DE-01'
+  - '|CMCU|-KR-01'
+  - CT-KR-01
   - 🇭🇰香港-Gemini-IEPL
   - 🇭🇰香港2-IEPL
   - 🇹🇼台湾-IEPL
