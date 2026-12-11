@@ -595,6 +595,28 @@
       }
     },
     {
+      "tag": "|CMCU|-HK-01-IPV6",
+      "server": "v6-test.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "88eeacb0-9bdd-4621-9ef8-74087dea7476",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk01.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "hk01.node.qixi.best"
+        }
+      }
+    },
+    {
       "tag": "🇭🇰香港-Gemini-IEPL",
       "server": "k48yi8.pty.asdfgh123.net",
       "server_port": 36602,

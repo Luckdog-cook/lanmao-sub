@@ -364,6 +364,20 @@ proxies:
     path: /download
     headers:
       Host: kr01.node.qixi.best
+- name: '|CMCU|-HK-01-IPV6'
+  server: v6-test.qixi.best
+  port: 443
+  type: trojan
+  password: 88eeacb0-9bdd-4621-9ef8-74087dea7476
+  network: ws
+  udp: true
+  tls: true
+  servername: hk01.node.qixi.best
+  client-fingerprint: firefox
+  ws-opts:
+    path: /download
+    headers:
+      Host: hk01.node.qixi.best
 - name: 🇭🇰香港-Gemini-IEPL
   server: k48yi8.pty.asdfgh123.net
   port: 36602
@@ -537,6 +551,7 @@ proxy-groups:
   - '|CTCU|-DE-01'
   - '|CMCU|-KR-01'
   - CT-KR-01
+  - '|CMCU|-HK-01-IPV6'
   - 🇭🇰香港-Gemini-IEPL
   - 🇭🇰香港2-IEPL
   - 🇹🇼台湾-IEPL
@@ -589,6 +604,7 @@ proxy-groups:
   - '|CTCU|-DE-01'
   - '|CMCU|-KR-01'
   - CT-KR-01
+  - '|CMCU|-HK-01-IPV6'
   - 🇭🇰香港-Gemini-IEPL
   - 🇭🇰香港2-IEPL
   - 🇹🇼台湾-IEPL
