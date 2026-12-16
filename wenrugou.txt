@@ -378,6 +378,32 @@ proxies:
     path: /download
     headers:
       Host: hk01.node.qixi.best
+- name: '|CMCU|HK-TEST'
+  server: hk-test02.node.qixi.best
+  port: 443
+  type: vless
+  uuid: 42611d09-569f-4d3b-ab8b-6114e41e2aa1
+  network: xhttp
+  udp: true
+  tls: true
+  servername: hk-test.node.qixi.best
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+- name: '|CMCU|HK-TEST-02'
+  server: hk-test02.node.qixi.best
+  port: 443
+  type: trojan
+  password: 42611d09-569f-4d3b-ab8b-6114e41e2aa1
+  network: ws
+  udp: true
+  tls: true
+  servername: hk-test02.node.qixi.best
+  client-fingerprint: chrome
+  ws-opts:
+    path: /download
+    headers:
+      Host: hk-test02.node.qixi.best
 - name: 🇭🇰[HK]HongKong01a-GPT优化
   server: hk01a.t11-a.app
   port: 35355
@@ -1060,6 +1086,8 @@ proxy-groups:
   - '|CMCU|-KR-01'
   - CT-KR-01
   - '|CMCU|-HK-01-IPV6'
+  - '|CMCU|HK-TEST'
+  - '|CMCU|HK-TEST-02'
   - 🇭🇰[HK]HongKong01a-GPT优化
   - 🇭🇰[HK]HongKong02a-GPT优化
   - 🇭🇰[HK]HongKong03a-GPT优化
@@ -1181,6 +1209,8 @@ proxy-groups:
   - '|CMCU|-KR-01'
   - CT-KR-01
   - '|CMCU|-HK-01-IPV6'
+  - '|CMCU|HK-TEST'
+  - '|CMCU|HK-TEST-02'
   - 🇭🇰[HK]HongKong01a-GPT优化
   - 🇭🇰[HK]HongKong02a-GPT优化
   - 🇭🇰[HK]HongKong03a-GPT优化

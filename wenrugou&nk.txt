@@ -617,6 +617,46 @@
       }
     },
     {
+      "tag": "|CMCU|HK-TEST",
+      "server": "hk-test02.node.qixi.best",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk-test.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "xhttp"
+      }
+    },
+    {
+      "tag": "|CMCU|HK-TEST-02",
+      "server": "hk-test02.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk-test02.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "hk-test02.node.qixi.best"
+        }
+      }
+    },
+    {
       "tag": "🇭🇰[HK]HongKong01a-GPT优化",
       "server": "hk01a.t11-a.app",
       "server_port": 35355,
