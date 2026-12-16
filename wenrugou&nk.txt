@@ -1,126 +1,6 @@
 {
   "outbounds": [
     {
-      "tag": "🇭🇰香港-Gemini-IEPL",
-      "server": "k48yi8.pty.asdfgh123.net",
-      "server_port": 36602,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
-      "plugin": "obfs-local",
-      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
-    },
-    {
-      "tag": "🇭🇰香港2-IEPL",
-      "server": "y06gl3mx.jhm.qwer123.net",
-      "server_port": 36602,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
-      "plugin": "obfs-local",
-      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
-    },
-    {
-      "tag": "🇹🇼台湾-IEPL",
-      "server": "k48yi8.pty.asdfgh123.net",
-      "server_port": 36603,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
-      "plugin": "obfs-local",
-      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
-    },
-    {
-      "tag": "🇹🇼台湾2-IEPL",
-      "server": "y06gl3mx.jhm.qwer123.net",
-      "server_port": 36603,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
-      "plugin": "obfs-local",
-      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
-    },
-    {
-      "tag": "🇸🇬新加坡-Gemini-IEPL",
-      "server": "k48yi8.pty.asdfgh123.net",
-      "server_port": 36604,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
-      "plugin": "obfs-local",
-      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
-    },
-    {
-      "tag": "🇸🇬新加坡2-Gemini-IEPL",
-      "server": "y06gl3mx.jhm.qwer123.net",
-      "server_port": 36604,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
-      "plugin": "obfs-local",
-      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
-    },
-    {
-      "tag": "🇯🇵日本-IEPL-GPT",
-      "server": "k48yi8.pty.asdfgh123.net",
-      "server_port": 36609,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
-      "plugin": "obfs-local",
-      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
-    },
-    {
-      "tag": "🇯🇵日本2-IEPL-GPT",
-      "server": "y06gl3mx.jhm.qwer123.net",
-      "server_port": 36609,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
-      "plugin": "obfs-local",
-      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
-    },
-    {
-      "tag": "🇯🇵日本家宽-IEPL2",
-      "server": "y06gl3mx.jhm.qwer123.net",
-      "server_port": 36610,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
-      "plugin": "obfs-local",
-      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
-    },
-    {
-      "tag": "🇺🇸美国-IEPL-GPT",
-      "server": "k48yi8.pty.asdfgh123.net",
-      "server_port": 36608,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
-      "plugin": "obfs-local",
-      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
-    },
-    {
-      "tag": "🇺🇸美国2-IEPL-GPT",
-      "server": "y06gl3mx.jhm.qwer123.net",
-      "server_port": 36608,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
-      "plugin": "obfs-local",
-      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
-    },
-    {
-      "tag": "🇩🇪德国-IEPL",
-      "server": "k48yi8.pty.asdfgh123.net",
-      "server_port": 36611,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
-      "plugin": "obfs-local",
-      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
-    },
-    {
       "tag": "|CMCU|-HK-01",
       "server": "cmcu.qixi.lol",
       "server_port": 28838,
@@ -320,8 +200,8 @@
     },
     {
       "tag": "|CMCU|-JP-01",
-      "server": "45.192.197.241",
-      "server_port": 16606,
+      "server": "cmcu.qixi.lol",
+      "server_port": 23888,
       "type": "hysteria2",
       "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
@@ -353,8 +233,8 @@
     },
     {
       "tag": "|CMCU|-JP-04",
-      "server": "45.192.197.24",
-      "server_port": 16606,
+      "server": "cmcu.qixi.lol",
+      "server_port": 21888,
       "type": "hysteria2",
       "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
@@ -386,8 +266,8 @@
     },
     {
       "tag": "|CMCU|-JP-07",
-      "server": "217.217.78.55",
-      "server_port": 16606,
+      "server": "cmcu.qixi.lol",
+      "server_port": 20888,
       "type": "hysteria2",
       "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
@@ -733,6 +613,1206 @@
         "path": "/download",
         "headers": {
           "Host": "hk01.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong01a-GPT优化",
+      "server": "hk01a.t11-a.app",
+      "server_port": 35355,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong02a-GPT优化",
+      "server": "hk02a.t11-a.app",
+      "server_port": 35356,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk02a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong03a-GPT优化",
+      "server": "hk03a.t11-a.app",
+      "server_port": 35357,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk03a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong04-a",
+      "server": "hk04a.t11-a.app",
+      "server_port": 35358,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk04a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong05-a",
+      "server": "hk05a.t11-a.app",
+      "server_port": 35359,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk05a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong06-a",
+      "server": "hk06a.t11-a.app",
+      "server_port": 35360,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk06a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong07-a",
+      "server": "hk07a.t11-a.app",
+      "server_port": 35361,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk07a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong08-a",
+      "server": "hk08a.t11-a.app",
+      "server_port": 35362,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk08a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong09-a",
+      "server": "hk09a.t11-a.app",
+      "server_port": 35363,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk09a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong10-a",
+      "server": "hk10a.t11-a.app",
+      "server_port": 35365,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk10a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong11-a",
+      "server": "hk11a.t11-a.app",
+      "server_port": 35366,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk11a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong12-a",
+      "server": "hk12a.t11-a.app",
+      "server_port": 35367,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk12a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong13-a",
+      "server": "hk13a.t11-a.app",
+      "server_port": 35368,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk13a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong14-a",
+      "server": "hk14a.t11-a.app",
+      "server_port": 35369,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk14a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong15-a",
+      "server": "hk15a.t11-a.app",
+      "server_port": 35370,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk15a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong16-a",
+      "server": "hk16a.t11-a.app",
+      "server_port": 35371,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk16a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong17-a",
+      "server": "hk17a.t11-a.app",
+      "server_port": 35372,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk17a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong18-a",
+      "server": "hk18a.t11-a.app",
+      "server_port": 35373,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk18a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong19-a",
+      "server": "hk19a.t11-a.app",
+      "server_port": 35375,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk19a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇭🇰[HK]HongKong20-a",
+      "server": "hk20a.t11-a.app",
+      "server_port": 35376,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk20a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore01-a",
+      "server": "sg01a.t11-a.app",
+      "server_port": 27521,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore02-a",
+      "server": "sg02a.t11-a.app",
+      "server_port": 27522,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg02a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore03-a",
+      "server": "sg03a.t11-a.app",
+      "server_port": 27523,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg03a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore04-a",
+      "server": "sg04a.t11-a.app",
+      "server_port": 27524,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg04a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore05-a",
+      "server": "sg05a.t11-a.app",
+      "server_port": 27525,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg05a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore06-a",
+      "server": "sg06a.t11-a.app",
+      "server_port": 27526,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg06a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore07-a",
+      "server": "sg07a.t11-a.app",
+      "server_port": 27527,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg07a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore08-a",
+      "server": "sg08a.t11-a.app",
+      "server_port": 27528,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg08a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore09-a",
+      "server": "sg09a.t11-a.app",
+      "server_port": 27529,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg09a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore10-a",
+      "server": "sg10a.t11-a.app",
+      "server_port": 27530,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg10a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore11-a",
+      "server": "sg11a.t11-a.app",
+      "server_port": 27531,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg11a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore12-a",
+      "server": "sg12a.t11-a.app",
+      "server_port": 27532,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg12a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore13-a",
+      "server": "sg13a.t11-a.app",
+      "server_port": 27533,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg13a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore14-a",
+      "server": "sg14a.t11-a.app",
+      "server_port": 27534,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg14a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬[SG]Singapore15-a",
+      "server": "sg15a.t11-a.app",
+      "server_port": 27535,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg15a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵[JP]Tokyo01-a",
+      "server": "jp01a.t11-a.app",
+      "server_port": 35551,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵[JP]Tokyo02-a",
+      "server": "jp02a.t11-a.app",
+      "server_port": 35552,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp02a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵[JP]Tokyo03-a",
+      "server": "jp03a.t11-a.app",
+      "server_port": 35553,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp03a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵[JP]Tokyo04-a",
+      "server": "jp04a.t11-a.app",
+      "server_port": 35554,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp04a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵[JP]Tokyo05-a",
+      "server": "jp05a.t11-a.app",
+      "server_port": 35555,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp05a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵[JP]Tokyo06-a",
+      "server": "jp06a.t11-a.app",
+      "server_port": 35556,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp06a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵[JP]Tokyo07-a",
+      "server": "jp07a.t11-a.app",
+      "server_port": 35557,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp07a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵[JP]Tokyo08-a",
+      "server": "jp08a.t11-a.app",
+      "server_port": 35558,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp08a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵[JP]Tokyo09-a",
+      "server": "jp09a.t11-a.app",
+      "server_port": 35559,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp09a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵[JP]Tokyo10-a",
+      "server": "jp10a.t11-a.app",
+      "server_port": 35561,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp10a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸[US]Santa Clara 01a-GPT优化",
+      "server": "us01a.t11-a.app",
+      "server_port": 35660,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "us01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸[US]Santa Clara 02a-GPT优化",
+      "server": "us02a.t11-a.app",
+      "server_port": 35661,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "us02a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸[US]Santa Clara 03a-GPT优化",
+      "server": "us03a.t11-a.app",
+      "server_port": 35663,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "us03a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸[US]Santa Clara 04a-GPT优化",
+      "server": "us04a.t11-a.app",
+      "server_port": 35665,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "us04a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸[US]Santa Clara05a-GPT优化",
+      "server": "us05a.t11-a.app",
+      "server_port": 35666,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "us05a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸[US]Santa Clara06a-GPT优化",
+      "server": "us06a.t11-a.app",
+      "server_port": 35667,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "us06a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸[US]San Jose07a-GPT优化",
+      "server": "us07a.t11-a.app",
+      "server_port": 35668,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "us07a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸[US]San Jose08a-GPT优化",
+      "server": "us08a.t11-a.app",
+      "server_port": 35669,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "us08a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸[US]San Francisco09a-GPT优化",
+      "server": "us09a.t11-a.app",
+      "server_port": 35675,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "us09a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸[US]San Francisco10a-GPT优化",
+      "server": "us10a.t11-a.app",
+      "server_port": 35671,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "us10a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸[US]San Francisco11a-GPT优化",
+      "server": "us11a.t11-a.app",
+      "server_port": 35677,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "us11a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸[US]San Francisco12a-GPT优化",
+      "server": "us12a.t11-a.app",
+      "server_port": 35673,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "us12a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇼[TW]TaiPei01a-GPT优化",
+      "server": "tw01a.t11-a.app",
+      "server_port": 33801,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "tw01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇼[TW]TaiPei02a-GPT优化",
+      "server": "tw02a.t11-a.app",
+      "server_port": 33802,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "tw02a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇼[TW]TaiPei03a-GPT优化",
+      "server": "tw03a.t11-a.app",
+      "server_port": 33803,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "tw03a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇼[TW]TaiPei04a-GPT优化",
+      "server": "tw04a.t11-a.app",
+      "server_port": 33804,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "tw04a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇼[TW]TaiPei05a-GPT优化",
+      "server": "tw05a.t11-a.app",
+      "server_port": 33805,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "tw05a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇼[TW]TaiPei06a-GPT优化",
+      "server": "tw06a.t11-a.app",
+      "server_port": 33806,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "tw06a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇫🇷[FR]法国-Paris01-a",
+      "server": "fr01a.t11-a.app",
+      "server_port": 35801,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "fr01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇫🇷[FR]法国-Paris02-a",
+      "server": "fr02a.t11-a.app",
+      "server_port": 35802,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "fr02a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇬🇧[UK]英国Coventry01-a",
+      "server": "uk01a.t11-a.app",
+      "server_port": 35803,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "uk01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇬🇧[UK]英国Coventry02-a",
+      "server": "uk02a.t11-a.app",
+      "server_port": 35804,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "uk02a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪[DE]德国-Frankfurt01-a",
+      "server": "de01a.t11-a.app",
+      "server_port": 35805,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "de01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪[DE]德国-Frankfurt02-a",
+      "server": "de02a.t11-a.app",
+      "server_port": 35806,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "de02a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇰🇷[KR]首尔-Seoul-a",
+      "server": "kr01a.t11-a.app",
+      "server_port": 35807,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "kr01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇨🇦[CA]加拿大-Toronto-a",
+      "server": "ca01a.t11-a.app",
+      "server_port": 35808,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "ca01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱[NL]荷兰-Amsterdam-a",
+      "server": "nl01a.t11-a.app",
+      "server_port": 35809,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "nl01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇷🇺[RU]俄罗斯-Moscow-a",
+      "server": "ru01a.t11-a.app",
+      "server_port": 35810,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "ru01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇮🇳[IN]印度-bangalore-a",
+      "server": "in01a.t11-a.app",
+      "server_port": 35812,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "in01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇹🇷[TR]土耳其-Istanbul-a",
+      "server": "tr01a.t11-a.app",
+      "server_port": 35811,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "tr01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇦🇺[AU]澳大利亚-Sydney-a",
+      "server": "au01a.t11-a.app",
+      "server_port": 35813,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "au01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇻🇳[VN]越南-HoChiMinh-a",
+      "server": "vn01a.t11-a.app",
+      "server_port": 35814,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "vn01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇬[NG]尼日利亚-Lagos-a",
+      "server": "ng01a.t11-a.app",
+      "server_port": 35815,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "ng01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇦🇷[AR]阿根廷-BuenosAires-a",
+      "server": "ar01a.t11-a.app",
+      "server_port": 35816,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "ar01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇲🇰[MK]马其顿-Macedonia-a",
+      "server": "mk01a.t11-a.app",
+      "server_port": 35817,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "mk01a.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     }
