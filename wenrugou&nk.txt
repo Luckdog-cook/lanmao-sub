@@ -1,11 +1,131 @@
 {
   "outbounds": [
     {
+      "tag": "🇭🇰香港-Gemini-IEPL",
+      "server": "k48yi8.pty.asdfgh123.net",
+      "server_port": 36602,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
+      "plugin": "obfs-local",
+      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
+    },
+    {
+      "tag": "🇭🇰香港2-IEPL",
+      "server": "y06gl3mx.jhm.qwer123.net",
+      "server_port": 36602,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
+      "plugin": "obfs-local",
+      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
+    },
+    {
+      "tag": "🇹🇼台湾-IEPL",
+      "server": "k48yi8.pty.asdfgh123.net",
+      "server_port": 36603,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
+      "plugin": "obfs-local",
+      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
+    },
+    {
+      "tag": "🇹🇼台湾2-IEPL",
+      "server": "y06gl3mx.jhm.qwer123.net",
+      "server_port": 36603,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
+      "plugin": "obfs-local",
+      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
+    },
+    {
+      "tag": "🇸🇬新加坡-Gemini-IEPL",
+      "server": "k48yi8.pty.asdfgh123.net",
+      "server_port": 36604,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
+      "plugin": "obfs-local",
+      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
+    },
+    {
+      "tag": "🇸🇬新加坡2-Gemini-IEPL",
+      "server": "y06gl3mx.jhm.qwer123.net",
+      "server_port": 36604,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
+      "plugin": "obfs-local",
+      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
+    },
+    {
+      "tag": "🇯🇵日本-IEPL-GPT",
+      "server": "k48yi8.pty.asdfgh123.net",
+      "server_port": 36609,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
+      "plugin": "obfs-local",
+      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
+    },
+    {
+      "tag": "🇯🇵日本2-IEPL-GPT",
+      "server": "y06gl3mx.jhm.qwer123.net",
+      "server_port": 36609,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
+      "plugin": "obfs-local",
+      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
+    },
+    {
+      "tag": "🇯🇵日本家宽-IEPL2",
+      "server": "y06gl3mx.jhm.qwer123.net",
+      "server_port": 36610,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
+      "plugin": "obfs-local",
+      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
+    },
+    {
+      "tag": "🇺🇸美国-IEPL-GPT",
+      "server": "k48yi8.pty.asdfgh123.net",
+      "server_port": 36608,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
+      "plugin": "obfs-local",
+      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
+    },
+    {
+      "tag": "🇺🇸美国2-IEPL-GPT",
+      "server": "y06gl3mx.jhm.qwer123.net",
+      "server_port": 36608,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
+      "plugin": "obfs-local",
+      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
+    },
+    {
+      "tag": "🇩🇪德国-IEPL",
+      "server": "k48yi8.pty.asdfgh123.net",
+      "server_port": 36611,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "125ede50-8f07-4325-997e-646fb2d0e6e7",
+      "plugin": "obfs-local",
+      "plugin_opts": "obfs=http;obfs-host=8560fd3a4f65789283143cbd42991a78.baidu.com"
+    },
+    {
       "tag": "|CMCU|-HK-01",
       "server": "cmcu.qixi.lol",
       "server_port": 28838,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "hk01.node.qixi.best"
@@ -16,7 +136,7 @@
       "server": "cmcu.qixi.lol",
       "server_port": 22857,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "hk02.node.qixi.best"
@@ -27,7 +147,7 @@
       "server": "cmcu.qixi.lol",
       "server_port": 22868,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "hk03.node.qixi.best"
@@ -38,7 +158,7 @@
       "server": "cmcu.qixi.lol",
       "server_port": 22578,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "hk05.node.qixi.best"
@@ -49,7 +169,7 @@
       "server": "cmcu.qixi.lol",
       "server_port": 22787,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "hk06.node.qixi.best"
@@ -60,7 +180,7 @@
       "server": "cmcu.qixi.lol",
       "server_port": 22688,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "hk07.node.qixi.best"
@@ -71,7 +191,7 @@
       "server": "hk01.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "hk01.node.qixi.best",
@@ -93,7 +213,7 @@
       "server": "hk02.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "hk02.node.qixi.best",
@@ -115,7 +235,7 @@
       "server": "hk03.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "hk03.node.qixi.best",
@@ -137,7 +257,7 @@
       "server": "hk05.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "hk05.node.qixi.best",
@@ -159,7 +279,7 @@
       "server": "hk06.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "hk06.node.qixi.best",
@@ -181,7 +301,7 @@
       "server": "hk07.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "hk07.node.qixi.best",
@@ -203,7 +323,7 @@
       "server": "45.192.197.241",
       "server_port": 16606,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp01.node.qixi.best"
@@ -214,7 +334,7 @@
       "server": "cmcu.qixi.lol",
       "server_port": 23808,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp02.node.qixi.best"
@@ -225,7 +345,7 @@
       "server": "45.192.197.243",
       "server_port": 16606,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp03.node.qixi.best"
@@ -236,7 +356,7 @@
       "server": "45.192.197.24",
       "server_port": 16606,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp04.node.qixi.best"
@@ -247,7 +367,7 @@
       "server": "cmcu.qixi.lol",
       "server_port": 23120,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp05.node.qixi.best"
@@ -255,10 +375,10 @@
     },
     {
       "tag": "|CMCU|-JP-06",
-      "server": "216.23.120.16",
+      "server": "85.149.218.62",
       "server_port": 16606,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp06.node.qixi.best"
@@ -269,7 +389,7 @@
       "server": "217.217.78.55",
       "server_port": 16606,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp07.node.qixi.best"
@@ -280,7 +400,7 @@
       "server": "JP01.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp01.node.qixi.best",
@@ -302,7 +422,7 @@
       "server": "JP02.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp02.node.qixi.best",
@@ -324,7 +444,7 @@
       "server": "JP03.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp03.node.qixi.best",
@@ -346,7 +466,7 @@
       "server": "JP04.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp04.node.qixi.best",
@@ -368,7 +488,7 @@
       "server": "jp05.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp05.node.qixi.best",
@@ -390,7 +510,7 @@
       "server": "jp06.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp06.node.qixi.best",
@@ -412,7 +532,7 @@
       "server": "jp07.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "jp07.node.qixi.best",
@@ -434,7 +554,7 @@
       "server": "cmcu.qixi.lol",
       "server_port": 26882,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "tw01.node.qixi.best"
@@ -445,7 +565,7 @@
       "server": "tw01.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "tw01.node.qixi.best",
@@ -467,7 +587,7 @@
       "server": "cmcu.qixi.lol",
       "server_port": 26883,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "us01.node.qixi.best"
@@ -478,7 +598,7 @@
       "server": "us01.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "us01.node.qixi.best",
@@ -500,7 +620,7 @@
       "server": "cmcu.qixi.lol",
       "server_port": 26885,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "us02.node.qixi.best"
@@ -511,7 +631,7 @@
       "server": "us02.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "us02.node.qixi.best",
@@ -533,7 +653,7 @@
       "server": "193.168.200.241",
       "server_port": 16606,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "de01.node.qixi.best"
@@ -544,7 +664,7 @@
       "server": "de01.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "de01.node.qixi.best",
@@ -566,7 +686,7 @@
       "server": "cmcu.qixi.lol",
       "server_port": 23663,
       "type": "hysteria2",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "kr01.node.qixi.best"
@@ -577,7 +697,7 @@
       "server": "kr01.node.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "kr01.node.qixi.best",
@@ -599,7 +719,7 @@
       "server": "v6-test.qixi.best",
       "server_port": 443,
       "type": "trojan",
-      "password": "5281fc75-bd11-4755-998c-7da0d8c8a98b",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
       "tls": {
         "enabled": true,
         "server_name": "hk01.node.qixi.best",
