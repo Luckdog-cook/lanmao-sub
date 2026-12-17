@@ -1,662 +1,6 @@
 {
   "outbounds": [
     {
-      "tag": "|CMCU|-HK-01",
-      "server": "cmcu.qixi.lol",
-      "server_port": 28838,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk01.node.qixi.best"
-      }
-    },
-    {
-      "tag": "|CMCU|-HK-02",
-      "server": "cmcu.qixi.lol",
-      "server_port": 22857,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk02.node.qixi.best"
-      }
-    },
-    {
-      "tag": "|CMCU|-HK-03",
-      "server": "cmcu.qixi.lol",
-      "server_port": 22868,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk03.node.qixi.best"
-      }
-    },
-    {
-      "tag": "|CMCU|-HK-05",
-      "server": "cmcu.qixi.lol",
-      "server_port": 22578,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk05.node.qixi.best"
-      }
-    },
-    {
-      "tag": "|CMCU|-HK-06",
-      "server": "cmcu.qixi.lol",
-      "server_port": 22787,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk06.node.qixi.best"
-      }
-    },
-    {
-      "tag": "|CMCU|-HK-07",
-      "server": "cmcu.qixi.lol",
-      "server_port": 22688,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk07.node.qixi.best"
-      }
-    },
-    {
-      "tag": "CT-HK-01",
-      "server": "hk01.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk01.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "hk01.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "CT-HK-02",
-      "server": "hk02.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk02.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "hk02.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "CT-HK-03",
-      "server": "hk03.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk03.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "hk03.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "CT-HK-05",
-      "server": "hk05.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk05.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "hk05.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "CT-HK-06",
-      "server": "hk06.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk06.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "hk06.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "CT-HK-07",
-      "server": "hk07.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk07.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "hk07.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "|CMCU|-JP-01",
-      "server": "cmcu.qixi.lol",
-      "server_port": 23888,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp01.node.qixi.best"
-      }
-    },
-    {
-      "tag": "|CMCU|-JP-02",
-      "server": "cmcu.qixi.lol",
-      "server_port": 23808,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp02.node.qixi.best"
-      }
-    },
-    {
-      "tag": "|CMCU|-JP-03",
-      "server": "45.192.197.243",
-      "server_port": 16606,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp03.node.qixi.best"
-      }
-    },
-    {
-      "tag": "|CMCU|-JP-04",
-      "server": "cmcu.qixi.lol",
-      "server_port": 21888,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp04.node.qixi.best"
-      }
-    },
-    {
-      "tag": "|CMCU|-JP-05",
-      "server": "cmcu.qixi.lol",
-      "server_port": 23120,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp05.node.qixi.best"
-      }
-    },
-    {
-      "tag": "|CMCU|-JP-06",
-      "server": "85.149.218.62",
-      "server_port": 16606,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp06.node.qixi.best"
-      }
-    },
-    {
-      "tag": "|CMCU|-JP-07",
-      "server": "cmcu.qixi.lol",
-      "server_port": 20888,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp07.node.qixi.best"
-      }
-    },
-    {
-      "tag": "CT-JP-01",
-      "server": "JP01.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp01.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "jp01.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "CT-JP-02",
-      "server": "JP02.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp02.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "jp02.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "CT-JP-03",
-      "server": "JP03.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp03.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "jp03.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "CT-JP-04",
-      "server": "JP04.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp04.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "jp04.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "CT-JP-05",
-      "server": "jp05.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp05.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "jp05.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "CT-JP-06",
-      "server": "jp06.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp06.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/dwn",
-        "headers": {
-          "Host": "jp06.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "CT-JP-07",
-      "server": "jp07.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "jp07.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "jp07.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "|CMCU|-TW-01",
-      "server": "cmcu.qixi.lol",
-      "server_port": 26882,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "tw01.node.qixi.best"
-      }
-    },
-    {
-      "tag": "CT-TW-01",
-      "server": "tw01.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "tw01.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "tw01.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "|CMCU|-US-01",
-      "server": "cmcu.qixi.lol",
-      "server_port": 26883,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "us01.node.qixi.best"
-      }
-    },
-    {
-      "tag": "CT-US-01",
-      "server": "us01.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "us01.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "us01.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "|CMCU|-US-02",
-      "server": "cmcu.qixi.lol",
-      "server_port": 26885,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "us02.node.qixi.best"
-      }
-    },
-    {
-      "tag": "CT-US-02",
-      "server": "us02.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "us02.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "us02.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "|CU|-DE-01",
-      "server": "193.168.200.241",
-      "server_port": 16606,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "de01.node.qixi.best"
-      }
-    },
-    {
-      "tag": "|CTCU|-DE-01",
-      "server": "de01.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "de01.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "de01.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "|CMCU|-KR-01",
-      "server": "cmcu.qixi.lol",
-      "server_port": 23663,
-      "type": "hysteria2",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "kr01.node.qixi.best"
-      }
-    },
-    {
-      "tag": "CT-KR-01",
-      "server": "kr01.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "kr01.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "kr01.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "|CMCU|-HK-01-IPV6",
-      "server": "v6-test.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk01.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "hk01.node.qixi.best"
-        }
-      }
-    },
-    {
-      "tag": "|CMCU|HK-TEST",
-      "server": "hk-test02.node.qixi.best",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk-test.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "xhttp"
-      }
-    },
-    {
-      "tag": "|CMCU|HK-TEST-02",
-      "server": "hk-test02.node.qixi.best",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk-test02.node.qixi.best",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/download",
-        "headers": {
-          "Host": "hk-test02.node.qixi.best"
-        }
-      }
-    },
-    {
       "tag": "🇭🇰[HK]HongKong01a-GPT优化",
       "server": "hk01a.t11-a.app",
       "server_port": 35355,
@@ -1853,6 +1197,644 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "CU-HK-01",
+      "server": "cmcu.qixi.lol",
+      "server_port": 28838,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk01.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CU-HK-02",
+      "server": "cmcu.qixi.lol",
+      "server_port": 22857,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk02.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CU-HK-03",
+      "server": "cmcu.qixi.lol",
+      "server_port": 22868,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk03.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CU-HK-05",
+      "server": "cmcu.qixi.lol",
+      "server_port": 22578,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk05.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CU-HK-06",
+      "server": "cmcu.qixi.lol",
+      "server_port": 22787,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk06.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CU-HK-07",
+      "server": "cmcu.qixi.lol",
+      "server_port": 22688,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk07.node.qixi.best"
+      }
+    },
+    {
+      "tag": "|CMCT|-HK-01",
+      "server": "hk01.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk01.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "hk01.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCT|-HK-02",
+      "server": "hk02.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk02.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "hk02.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCT|-HK-03",
+      "server": "hk03.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk03.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "hk03.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCT|-HK-05",
+      "server": "hk05.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk05.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "hk05.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCT|-HK-06",
+      "server": "hk06.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk06.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "hk06.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCT|-HK-07",
+      "server": "hk07.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk07.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "hk07.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "CU-JP-01",
+      "server": "cmcu.qixi.lol",
+      "server_port": 23888,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp01.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CU-JP-02",
+      "server": "cmcu.qixi.lol",
+      "server_port": 23808,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp02.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CU-JP-03",
+      "server": "45.192.197.243",
+      "server_port": 16606,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp03.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CU-JP-04",
+      "server": "cmcu.qixi.lol",
+      "server_port": 21888,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp04.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CU-JP-05",
+      "server": "cmcu.qixi.lol",
+      "server_port": 23120,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp05.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CU-JP-06",
+      "server": "85.149.218.62",
+      "server_port": 16606,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp06.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CU-JP-07",
+      "server": "cmcu.qixi.lol",
+      "server_port": 20888,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp07.node.qixi.best"
+      }
+    },
+    {
+      "tag": "|CMCT|-JP-01",
+      "server": "JP01.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp01.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "jp01.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCT|-JP-02",
+      "server": "JP02.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp02.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "jp02.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCT|-JP-03",
+      "server": "JP03.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp03.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "jp03.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCT|-JP-04",
+      "server": "JP04.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp04.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "jp04.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCT|-JP-05",
+      "server": "jp05.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp05.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "jp05.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCT|-JP-06",
+      "server": "jp06.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp06.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/dwn",
+        "headers": {
+          "Host": "jp06.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCT|-JP-07",
+      "server": "jp07.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "jp07.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "jp07.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCU|-TW-01",
+      "server": "cmcu.qixi.lol",
+      "server_port": 26882,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "tw01.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CT-TW-01",
+      "server": "tw01.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "tw01.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "tw01.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCU|-US-01",
+      "server": "cmcu.qixi.lol",
+      "server_port": 26883,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "us01.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CT-US-01",
+      "server": "us01.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "us01.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "us01.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCU|-US-02",
+      "server": "cmcu.qixi.lol",
+      "server_port": 26885,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "us02.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CT-US-02",
+      "server": "us02.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "us02.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "us02.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CU|-DE-01",
+      "server": "193.168.200.241",
+      "server_port": 16606,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "de01.node.qixi.best"
+      }
+    },
+    {
+      "tag": "|CTCU|-DE-01",
+      "server": "de01.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "de01.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "de01.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCU|-KR-01",
+      "server": "cmcu.qixi.lol",
+      "server_port": 23663,
+      "type": "hysteria2",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "kr01.node.qixi.best"
+      }
+    },
+    {
+      "tag": "CT-KR-01",
+      "server": "kr01.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "kr01.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "kr01.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCU|-HK-01-IPV6",
+      "server": "v6-test.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk01.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "hk01.node.qixi.best"
+        }
+      }
+    },
+    {
+      "tag": "|CMCU|HK-TEST-02",
+      "server": "hk-test02.node.qixi.best",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "42611d09-569f-4d3b-ab8b-6114e41e2aa1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk-test02.node.qixi.best",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/download",
+        "headers": {
+          "Host": "hk-test02.node.qixi.best"
         }
       }
     }
