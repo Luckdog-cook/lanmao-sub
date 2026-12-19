@@ -164,6 +164,14 @@ proxies:
   sni: hk20a.t11-a.app
   client-fingerprint: chrome
   udp: true
+- name: 🇭🇰[HK]HongKong-实验2
+  server: hk-test2.t11-a.app
+  port: 58372
+  type: anytls
+  password: 14849096-d9cb-4871-a44b-3d2e2b857c26
+  sni: hk-test2.t11-a.app
+  client-fingerprint: chrome
+  udp: true
 - name: 🇸🇬[SG]Singapore01-a
   server: sg01a.t11-a.app
   port: 27521
@@ -669,6 +677,7 @@ proxy-groups:
   - 🇭🇰[HK]HongKong18-a
   - 🇭🇰[HK]HongKong19-a
   - 🇭🇰[HK]HongKong20-a
+  - 🇭🇰[HK]HongKong-实验2
   - 🇸🇬[SG]Singapore01-a
   - 🇸🇬[SG]Singapore02-a
   - 🇸🇬[SG]Singapore03-a
@@ -753,6 +762,7 @@ proxy-groups:
   - 🇭🇰[HK]HongKong18-a
   - 🇭🇰[HK]HongKong19-a
   - 🇭🇰[HK]HongKong20-a
+  - 🇭🇰[HK]HongKong-实验2
   - 🇸🇬[SG]Singapore01-a
   - 🇸🇬[SG]Singapore02-a
   - 🇸🇬[SG]Singapore03-a

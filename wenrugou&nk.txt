@@ -301,6 +301,21 @@
       }
     },
     {
+      "tag": "🇭🇰[HK]HongKong-实验2",
+      "server": "hk-test2.t11-a.app",
+      "server_port": 58372,
+      "type": "anytls",
+      "password": "14849096-d9cb-4871-a44b-3d2e2b857c26",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk-test2.t11-a.app",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
       "tag": "🇸🇬[SG]Singapore01-a",
       "server": "sg01a.t11-a.app",
       "server_port": 27521,
