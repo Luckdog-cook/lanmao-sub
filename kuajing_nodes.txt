@@ -1,1 +1,1 @@
-vless://390dd3e2-87c6-4315-a2bf-0138179c83a6@112.121.184.194:10002?type=tcp&security=reality&fp=chrome&pbk=Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE&sid=9c131dce&sni=cloudflare.com#US-765-ivmt7arn
+vless://b48c781e-8450-421c-93ed-9508a979de3f@112.121.184.194:10002?type=tcp&security=reality&fp=chrome&pbk=Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE&sid=9c131dce&sni=cloudflare.com#US-765-9da9ct0g
