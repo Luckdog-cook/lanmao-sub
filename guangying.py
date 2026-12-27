@@ -1,24 +1,18 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-光影VPN (com.guangying.go 3.2.1) 全节点抓取
+光影VPN (com.guangying.go 3.2.1) 全节点抓取 —— 修复版
 --------------------------------------------
-老版 43.159.7.5 的 SS 已停服(全端口只剩 22), 新版走 API:
+修复点(相对旧版):
+  1. link 是 sing-box outbound schema, 传输层在 transport.type
+     (旧版读 network/ws_settings, 全部误判成 tcp -> ws/grpc 节点全超时)
+  2. ws 补 path+Host, grpc 补 serviceName, httpupgrade/http 各自映射
+  3. URI 增加 allowInsecure=1 (tls.insecure 时), security=none 支持
 
-  BASE  https://www.gynew.men/api/
-  HDR   agentX: super-ok-http
-  加密  AES-256-CBC  key=Gz#8kP@mQ2xL!nRv4Yw&TbE6sJdF0cAh  iv=Xk3N7pQ1mZ9wL5rT
-
-流程:
-  1. getInfo(imei="di:"+16hex)   设备自动注册, 返回 user id
-  2. getlist(user=<id>)          返回全部线路分组 + server id + 地区
-  3. getserver(user=<id>,id=<sid>) 逐个取配置 -> link 是 sing-box JSON 明文
-  4. 转 vless:// URI -> base64 订阅
-
-注意:
-  - imei 必须是 "di:" + 16 位 hex
-  - 必须先拿到 user id 再调 getlist, 传 user=0 会返回 ThinkPHP 错误页
-  - VIP 组用参数 id, SVIP 组用 server_id, 脚本两种都试
+用法不变:
+  python3 gy.py                    # 输出 guangying.txt (base64 订阅)
+  GY_FORCE=1 python3 gy.py        # 强制重抓
+  XRAY_BIN=/path/xray python3 gy.py   # 开启实测出口
 """
 import base64, json, os, sys, time, uuid
 import requests
@@ -65,14 +59,12 @@ CC_NAME = {
 
 
 def flag_of(cc):
-    """US -> \U0001F1FA\U0001F1F8 (区域指示符)"""
     if not cc or len(cc) != 2 or not cc.isalpha():
-        return "\U0001F310"
+        return "\U0001F1F3\U0001F1F1"
     return "".join(chr(0x1F1E6 + ord(c.upper()) - 65) for c in cc)
 
 
 def geo_lookup(hosts):
-    """批量查真实出口归属: {host: (cc, 中文名)}"""
     res = {}
     hs = [h for h in dict.fromkeys(hosts) if h]
     for i in range(0, len(hs), 90):
@@ -91,6 +83,17 @@ def geo_lookup(hosts):
     return res
 
 
+def _transport_of(n):
+    """sing-box: 传输层信息在 transport 键里, 没有 network 键"""
+    tr = n.get("transport") or {}
+    ttype = tr.get("type") or "tcp"
+    hdr = tr.get("headers") or {}
+    host = hdr.get("Host") or hdr.get("host")
+    if isinstance(host, list):
+        host = host[0] if host else None
+    return ttype, tr, host
+
+
 def verify_exit(nodes, workers=5):
     """用 xray 逐个跑通并取真实出口: {id(node): (cc, 中文名, 出口IP)}"""
     import subprocess as sp
@@ -106,21 +109,30 @@ def verify_exit(nodes, workers=5):
         port = 12000 + i
         tls = n.get("tls") or {}
         ro = tls.get("reality") or {}
-        net = n.get("network", "tcp")
-        ss = {"network": net}
+        ttype, tr, whost = _transport_of(n)
+        ss = {"network": "h2" if ttype == "http" else ttype}
         if ro.get("enabled"):
             ss["security"] = "reality"
             ss["realitySettings"] = {"serverName": tls.get("server_name", ""),
                                      "publicKey": ro.get("public_key", ""),
                                      "shortId": ro.get("short_id", ""),
                                      "fingerprint": (tls.get("utls") or {}).get("fingerprint", "chrome")}
-        else:
+        elif tls.get("enabled") or tls.get("server_name"):
             ss["security"] = "tls"
             ss["tlsSettings"] = {"serverName": tls.get("server_name", ""),
                                  "fingerprint": (tls.get("utls") or {}).get("fingerprint", "chrome"),
                                  "allowInsecure": True}
-        if net == "ws":
-            ss["wsSettings"] = {"path": (n.get("ws_settings") or {}).get("path", "/")}
+        if ttype == "ws":
+            ss["wsSettings"] = {"path": tr.get("path", "/"),
+                                "headers": {"Host": whost or ""}}
+        elif ttype == "grpc":
+            ss["grpcSettings"] = {"serviceName": tr.get("service_name", "")}
+        elif ttype == "httpupgrade":
+            ss["httpupgradeSettings"] = {"path": tr.get("path", "/"),
+                                         "host": whost or ""}
+        elif ttype == "http":
+            ss["httpSettings"] = {"path": tr.get("path", "/"),
+                                  "Host": [whost] if whost else []}
         usr = {"id": n["uuid"], "encryption": "none"}
         if n.get("flow"):
             usr["flow"] = n["flow"]
@@ -168,7 +180,6 @@ def verify_exit(nodes, workers=5):
 
 
 def level_of(loc):
-    """从销售名里取 VIP / SVIP"""
     up = (loc or "").upper()
     if "SVIP" in up:
         return "SVIP"
@@ -180,26 +191,39 @@ def level_of(loc):
 def to_uri(n):
     tls = n.get("tls") or {}
     r = tls.get("reality") or {}
-    q = {
-        "encryption": "none",
-        "security": "reality" if r.get("enabled") else "tls",
-        "sni": tls.get("server_name", ""),
-        "fp": (tls.get("utls") or {}).get("fingerprint", "chrome"),
-        "type": n.get("network", "tcp"),
-    }
+    ttype, tr, whost = _transport_of(n)
+    has_tls = bool(r.get("enabled") or tls.get("enabled") or tls.get("server_name"))
+    q = {"encryption": "none",
+         "security": "reality" if r.get("enabled") else ("tls" if has_tls else "none"),
+         "type": ttype}
+    if has_tls:
+        q["sni"] = tls.get("server_name", "")
+        q["fp"] = (tls.get("utls") or {}).get("fingerprint", "chrome")
+        if tls.get("insecure"):
+            q["allowInsecure"] = "1"
     if n.get("flow"):
         q["flow"] = n["flow"]
     if r.get("enabled"):
         q["pbk"] = r.get("public_key", "")
         q["sid"] = r.get("short_id", "")
-    if n.get("network") == "ws":
-        q["path"] = (n.get("ws_settings") or {}).get("path", "/")
+    if ttype in ("ws", "httpupgrade"):
+        if tr.get("path"):
+            q["path"] = tr["path"]
+        if whost:
+            q["host"] = whost
+    elif ttype == "grpc":
+        if tr.get("service_name"):
+            q["serviceName"] = tr["service_name"]
+    elif ttype == "http":
+        if tr.get("path"):
+            q["path"] = tr["path"]
+        if whost:
+            q["host"] = whost
     qs = "&".join(f"{k}={quote(str(v), safe='')}" for k, v in q.items() if v)
     return f'vless://{n["uuid"]}@{n["server"]}:{n["server_port"]}?{qs}'
 
 
 def register():
-    """设备自动注册, 返回 (params, uid, info_raw)"""
     for i in range(TRIES):
         dev = "di:" + uuid.uuid4().hex[:16]
         p = {"imei": dev, "user": "0", "v": "3.2.1", "cid": "1",
@@ -229,7 +253,6 @@ def save_state(d):
 
 
 def main():
-    import time
     st = load_state()
     exp = int(st.get("expires_at", 0))
     if os.environ.get("GY_FORCE") == "1":
@@ -295,7 +318,6 @@ def main():
         print("[x] 没有节点")
         return 1
 
-    # 服务端的 location 是销售名, 与真实出口经常不符 -> 实测出口 IP 决定国家
     print("\n=== 归属校正 ===")
     exits = verify_exit(nodes)
     geo = geo_lookup([n.get("server") for n in nodes])
@@ -322,7 +344,7 @@ def main():
     open(OUT, "wb").write(base64.b64encode("\n".join(uris).encode()))
     print(f"\n[+] {OUT}: {len(nodes)} 个节点")
     for n in nodes:
-        print(f"    {n['_tag']:<20} {n.get('server')}:{n.get('server_port')}")
+        print(f"    {n['_tag']:<20} {n.get('server')}:{n.get('server_port')} [{(n.get('transport') or {}).get('type') or 'tcp'}]")
     return 0
 
 
